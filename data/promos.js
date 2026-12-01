@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2026-11-30T03:18:23.610Z · run actions-46346192944
+// 生成时间 2026-12-01T10:38:39.728Z · run actions-46628571820
 globalThis.PROMOS = {
-  "generatedAt": "2026-11-30T03:18:23.610Z",
-  "run": "actions-46346192944",
+  "generatedAt": "2026-12-01T10:38:39.728Z",
+  "run": "actions-46628571820",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:10.315Z"
+      "fetchedAt": "2026-12-01T10:38:25.971Z"
     },
     {
       "siteId": "glm",
@@ -27,9 +27,9 @@ globalThis.PROMOS = {
         "订阅套餐后，在上述工具中调用 GLM 模型，按接入指南配置即可使用套餐额度。",
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
-      "hash": "55201ce4da1af668",
+      "hash": "1250b5d74825d438",
       "changed": true,
-      "fetchedAt": "2026-11-30T03:18:10.372Z"
+      "fetchedAt": "2026-12-01T10:38:26.010Z"
     },
     {
       "siteId": "kimi",
@@ -40,7 +40,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f21c70aeb7fcb92a",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:10.373Z"
+      "fetchedAt": "2026-12-01T10:38:26.011Z"
     },
     {
       "siteId": "kimi",
@@ -51,9 +51,9 @@ globalThis.PROMOS = {
       "snippets": [
         "文件相关接口（文件内容抽取/文件存储） 限时免费 ，即您只上传并抽取文档时，文件接口本身不产生费用。"
       ],
-      "hash": "9dde0793cd4cf635",
+      "hash": "44b671b308310213",
       "changed": true,
-      "fetchedAt": "2026-11-30T03:18:10.375Z"
+      "fetchedAt": "2026-12-01T10:38:26.012Z"
     },
     {
       "siteId": "minimax",
@@ -62,9 +62,9 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "MiniMax",
       "snippets": [],
-      "hash": "1f4ec42f86789e32",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:12.672Z"
+      "hash": "11c0acae2153efab",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:28.426Z"
     },
     {
       "siteId": "minimax",
@@ -75,9 +75,9 @@ globalThis.PROMOS = {
       "snippets": [
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同，其中视频生成的消耗远高于文本，经常生成视频时额度会用得更快。"
       ],
-      "hash": "84836a9608688e84",
+      "hash": "9a08ab158ce66b23",
       "changed": true,
-      "fetchedAt": "2026-11-30T03:18:12.674Z"
+      "fetchedAt": "2026-12-01T10:38:28.427Z"
     },
     {
       "siteId": "mimo",
@@ -88,7 +88,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:12.675Z"
+      "fetchedAt": "2026-12-01T10:38:28.428Z"
     },
     {
       "siteId": "trae",
@@ -99,7 +99,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:12.676Z",
+      "fetchedAt": "2026-12-01T10:38:28.429Z",
       "error": "HTTP 403"
     },
     {
@@ -116,7 +116,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4bf2396bd8545022",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:15.538Z"
+      "fetchedAt": "2026-12-01T10:38:30.925Z"
     },
     {
       "siteId": "qoder",
@@ -127,7 +127,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:15.541Z"
+      "fetchedAt": "2026-12-01T10:38:30.927Z"
     },
     {
       "siteId": "raccoon",
@@ -141,9 +141,9 @@ globalThis.PROMOS = {
         "免费版、个人升级版、企业标准版怎么选，积分不够用了怎么办？",
         "一个人偶尔用，从免费版开始就够；"
       ],
-      "hash": "70c206417f398a34",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:15.542Z"
+      "hash": "f781c6f8c42c9c5c",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:30.927Z"
     },
     {
       "siteId": "raccoon",
@@ -152,13 +152,13 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "订阅与部署 | 商汤小浣熊",
       "snippets": [
-        "双十一限时特惠 · 加油包 低至 4 折 小包 1500 积分 ¥ 3.9 起 原价 ¥ 9.9 立即购买 推荐 大包 3500 积分 ¥ 15.9 原价 ¥ 19.9 立即购买 未订阅升级版？",
-        "先 获取升级版 即可购买加油包 积分怎么用？",
+        "永久有效 小包 1500 积分 ¥ 9.9 立即购买 推荐 大包 3500 积分 ¥ 19.9 立即购买 未订阅升级版？",
+        "获取个人升级版 积分怎么用？",
         "一次充值、按需消耗、不再为“次数”算账 1 一次对话 ≈ 1~5 积分 常规问答消耗低，长上下文与复杂任务按比例提升 2 不同任务复杂不同 PPT 生成、深度搜索、长文档解析按算力计费 3 余额实时可见 在账户区域和对话顶部查看余额与消耗。"
       ],
-      "hash": "811abd1945d7075a",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:15.544Z"
+      "hash": "b1ca83fa36e2dcd1",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:30.928Z"
     },
     {
       "siteId": "loomy",
@@ -169,7 +169,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:18.412Z",
+      "fetchedAt": "2026-12-01T10:38:33.986Z",
       "error": "ENOTFOUND"
     },
     {
@@ -181,9 +181,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Free models 03 Add more models Bring your own subscription, or use OpenCode Go's curated models from $10/month."
       ],
-      "hash": "acba228710889eb0",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:18.414Z"
+      "hash": "3c8a823539af7f6f",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:33.987Z"
     },
     {
       "siteId": "opencode",
@@ -197,9 +197,9 @@ globalThis.PROMOS = {
         "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time.",
         "Seaglass Alpha Free is a stealth model that’s free on OpenCode for a limited time."
       ],
-      "hash": "5a4df230b45c76aa",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:18.415Z"
+      "hash": "5cde39fdfbb4ca97",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:33.988Z"
     },
     {
       "siteId": "commandcode",
@@ -215,7 +215,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4ebc933dcd800776",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:18.416Z"
+      "fetchedAt": "2026-12-01T10:38:33.989Z"
     },
     {
       "siteId": "devin",
@@ -226,7 +226,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "ba57911d92d3b19f",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:20.831Z"
+      "fetchedAt": "2026-12-01T10:38:36.910Z"
     },
     {
       "siteId": "devin",
@@ -234,10 +234,13 @@ globalThis.PROMOS = {
       "status": "ok",
       "kind": "text",
       "title": "Plans and Pricing | Devin",
-      "snippets": [],
-      "hash": "ee639de67a063980",
-      "changed": false,
-      "fetchedAt": "2026-11-30T03:18:20.832Z"
+      "snippets": [
+        "Teams has no per-member allowance: every member's usage draws from the team's shared on-demand credits.",
+        "How does Teams pricing work? Teams is a flat $80/month for up to 100 members, with no per-seat price."
+      ],
+      "hash": "bec732fa02ee5330",
+      "changed": true,
+      "fetchedAt": "2026-12-01T10:38:36.911Z"
     },
     {
       "siteId": "copilot",
@@ -253,7 +256,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e22f4296e6c897b9",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:20.833Z"
+      "fetchedAt": "2026-12-01T10:38:36.912Z"
     },
     {
       "siteId": "copilot",
@@ -269,7 +272,7 @@ globalThis.PROMOS = {
       ],
       "hash": "871e23a978dac541",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:20.834Z"
+      "fetchedAt": "2026-12-01T10:38:36.913Z"
     },
     {
       "siteId": "sensenova",
@@ -283,7 +286,7 @@ globalThis.PROMOS = {
       ],
       "hash": "be0167f50afb2d73",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:21.633Z"
+      "fetchedAt": "2026-12-01T10:38:37.747Z"
     },
     {
       "siteId": "gemini",
@@ -299,7 +302,7 @@ globalThis.PROMOS = {
       ],
       "hash": "315d4b7827c8610a",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:21.634Z"
+      "fetchedAt": "2026-12-01T10:38:37.749Z"
     },
     {
       "siteId": "workbuddy",
@@ -310,7 +313,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:21.635Z"
+      "fetchedAt": "2026-12-01T10:38:37.749Z"
     },
     {
       "siteId": "opendesign",
@@ -321,7 +324,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-11-30T03:18:21.636Z"
+      "fetchedAt": "2026-12-01T10:38:37.750Z"
     }
   ]
 };
