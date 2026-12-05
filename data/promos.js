@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2026-12-04T10:59:24.805Z · run actions-47320967613
+// 生成时间 2026-12-05T03:30:48.457Z · run actions-47473624092
 globalThis.PROMOS = {
-  "generatedAt": "2026-12-04T10:59:24.805Z",
-  "run": "actions-47320967613",
+  "generatedAt": "2026-12-05T03:30:48.457Z",
+  "run": "actions-47473624092",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:11.170Z"
+      "fetchedAt": "2026-12-05T03:30:33.232Z"
     },
     {
       "siteId": "glm",
@@ -27,9 +27,9 @@ globalThis.PROMOS = {
         "订阅套餐后，在上述工具中调用 GLM 模型，按接入指南配置即可使用套餐额度。",
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
-      "hash": "94bef82de7617bed",
+      "hash": "6b6936146cadd5b1",
       "changed": true,
-      "fetchedAt": "2026-12-04T10:59:11.226Z"
+      "fetchedAt": "2026-12-05T03:30:33.288Z"
     },
     {
       "siteId": "kimi",
@@ -40,7 +40,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f21c70aeb7fcb92a",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:11.228Z"
+      "fetchedAt": "2026-12-05T03:30:33.289Z"
     },
     {
       "siteId": "kimi",
@@ -51,9 +51,9 @@ globalThis.PROMOS = {
       "snippets": [
         "文件相关接口（文件内容抽取/文件存储） 限时免费 ，即您只上传并抽取文档时，文件接口本身不产生费用。"
       ],
-      "hash": "2954d64a6db760da",
+      "hash": "1d743a7abd575ba6",
       "changed": true,
-      "fetchedAt": "2026-12-04T10:59:11.229Z"
+      "fetchedAt": "2026-12-05T03:30:33.290Z"
     },
     {
       "siteId": "minimax",
@@ -63,8 +63,8 @@ globalThis.PROMOS = {
       "title": "MiniMax",
       "snippets": [],
       "hash": "f5de182c0add0ec0",
-      "changed": true,
-      "fetchedAt": "2026-12-04T10:59:14.087Z"
+      "changed": false,
+      "fetchedAt": "2026-12-05T03:30:36.290Z"
     },
     {
       "siteId": "minimax",
@@ -77,9 +77,9 @@ globalThis.PROMOS = {
         "其他模型同时消耗 5 小时额度和周额度。",
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同，其中视频生成的消耗远高于文本，经常生成视频时额度会用得更快。"
       ],
-      "hash": "0740ee65a9a30675",
+      "hash": "269bade555a3ff3f",
       "changed": true,
-      "fetchedAt": "2026-12-04T10:59:14.089Z"
+      "fetchedAt": "2026-12-05T03:30:36.292Z"
     },
     {
       "siteId": "mimo",
@@ -90,7 +90,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:14.090Z"
+      "fetchedAt": "2026-12-05T03:30:36.293Z"
     },
     {
       "siteId": "trae",
@@ -101,7 +101,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:14.091Z",
+      "fetchedAt": "2026-12-05T03:30:36.294Z",
       "error": "HTTP 403"
     },
     {
@@ -118,7 +118,7 @@ globalThis.PROMOS = {
       ],
       "hash": "44ca61cd51fd01cb",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:17.334Z"
+      "fetchedAt": "2026-12-05T03:30:39.471Z"
     },
     {
       "siteId": "qoder",
@@ -129,7 +129,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:17.335Z"
+      "fetchedAt": "2026-12-05T03:30:39.473Z"
     },
     {
       "siteId": "raccoon",
@@ -145,7 +145,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f781c6f8c42c9c5c",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:17.337Z"
+      "fetchedAt": "2026-12-05T03:30:39.474Z"
     },
     {
       "siteId": "raccoon",
@@ -160,7 +160,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b1ca83fa36e2dcd1",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:17.338Z"
+      "fetchedAt": "2026-12-05T03:30:39.475Z"
     },
     {
       "siteId": "loomy",
@@ -171,7 +171,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:19.760Z",
+      "fetchedAt": "2026-12-05T03:30:42.060Z",
       "error": "ENOTFOUND"
     },
     {
@@ -183,9 +183,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Free models 03 Add more models Bring your own subscription, or use OpenCode Go's curated models from $10/month."
       ],
-      "hash": "581616c01b4f8fe4",
+      "hash": "6ccf6dc5b3d62824",
       "changed": true,
-      "fetchedAt": "2026-12-04T10:59:19.762Z"
+      "fetchedAt": "2026-12-05T03:30:42.061Z"
     },
     {
       "siteId": "opencode",
@@ -196,12 +196,12 @@ globalThis.PROMOS = {
       "snippets": [
         "Nemotron 3.5 Lightning Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data.",
         "Nemotron 3.5 Super VL Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data.",
-        "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time.",
-        "Seaglass Alpha Free is a stealth model that’s free on OpenCode for a limited time."
+        "Tinsel Alpha Free is a stealth model that’s free on OpenCode for a limited time.",
+        "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time."
       ],
-      "hash": "f309b7974b735901",
-      "changed": false,
-      "fetchedAt": "2026-12-04T10:59:19.763Z"
+      "hash": "73d37f938e4e3f02",
+      "changed": true,
+      "fetchedAt": "2026-12-05T03:30:42.062Z"
     },
     {
       "siteId": "commandcode",
@@ -217,7 +217,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5b9d2f89835e48fe",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:19.764Z"
+      "fetchedAt": "2026-12-05T03:30:42.063Z"
     },
     {
       "siteId": "devin",
@@ -227,8 +227,8 @@ globalThis.PROMOS = {
       "title": "Devin: the autonomous software engineer",
       "snippets": [],
       "hash": "94c429418a111069",
-      "changed": true,
-      "fetchedAt": "2026-12-04T10:59:22.045Z"
+      "changed": false,
+      "fetchedAt": "2026-12-05T03:30:44.607Z"
     },
     {
       "siteId": "devin",
@@ -242,7 +242,7 @@ globalThis.PROMOS = {
       ],
       "hash": "48d4f2add8a57eff",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.047Z"
+      "fetchedAt": "2026-12-05T03:30:44.609Z"
     },
     {
       "siteId": "copilot",
@@ -258,7 +258,7 @@ globalThis.PROMOS = {
       ],
       "hash": "90186987283bcde1",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.048Z"
+      "fetchedAt": "2026-12-05T03:30:44.609Z"
     },
     {
       "siteId": "copilot",
@@ -274,7 +274,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aee1ab6f4035dabc",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.049Z"
+      "fetchedAt": "2026-12-05T03:30:44.610Z"
     },
     {
       "siteId": "sensenova",
@@ -288,7 +288,7 @@ globalThis.PROMOS = {
       ],
       "hash": "be0167f50afb2d73",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.800Z"
+      "fetchedAt": "2026-12-05T03:30:45.308Z"
     },
     {
       "siteId": "gemini",
@@ -304,7 +304,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aab297eef07450c8",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.801Z"
+      "fetchedAt": "2026-12-05T03:30:45.310Z"
     },
     {
       "siteId": "workbuddy",
@@ -315,7 +315,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.802Z"
+      "fetchedAt": "2026-12-05T03:30:45.310Z"
     },
     {
       "siteId": "opendesign",
@@ -326,7 +326,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-04T10:59:22.803Z"
+      "fetchedAt": "2026-12-05T03:30:45.311Z"
     }
   ]
 };
