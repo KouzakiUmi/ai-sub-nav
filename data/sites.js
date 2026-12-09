@@ -1447,5 +1447,455 @@ globalThis.SITES = [
       "https://www.teleai.com.cn/doc/pzIdXanXCh5cPdY2xf3u/RODMM4LY5BRbo1gVrgHB",
       "https://ta.teleai.com.cn/pricing"
     ]
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro IDE",
+    "vendor": "Amazon Web Services",
+    "category": "work",
+    "monogram": "K",
+    "hue": 264,
+    "tagline": "把功能需求写成规格、设计和实现任务，再逐步修改代码",
+    "url": "https://kiro.dev/downloads/",
+    "freeTier": "个人 Free 档每月 50 credits。任务按实际工作量扣费，一条复杂指令可能消耗多分。",
+    "freeSource": "https://kiro.dev/pricing/",
+    "freeKind": "official",
+    "pricing": "首次升级 Pro 须绑卡，当月剩余时段免费，另有 500 试用分，保留 12 个月。普通免费注册适用每月 50 分。",
+    "priceSource": "https://kiro.dev/pricing/",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每月额度",
+      "编程 IDE"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://kiro.dev/pricing/"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "manus-desktop",
+    "name": "Manus Desktop",
+    "vendor": "Manus",
+    "category": "work",
+    "monogram": "M",
+    "hue": 43,
+    "tagline": "桌面端可在用户指定的本地文件夹整理、检索和处理文件",
+    "url": "https://manus.im/download",
+    "freeTier": "新注册账号有 1,000 分。免费用户每天登录可刷新 300 分，仅当日有效，只可用于 Manus 2.0 Lite。日赠分每月最多使用 1,500 分，月初 UTC 00:00 重置。",
+    "freeSource": "https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed",
+    "freeKind": "official",
+    "pricing": "免费档的桌面端与网页使用同一积分余额。任务依复杂度和执行时长消耗积分。",
+    "priceSource": "https://help.manus.im/en/articles/14134826-understanding-credit-consumption-in-the-manus-desktop-app",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日登录",
+      "每月上限",
+      "文件处理"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://help.manus.im/en/articles/14134826-understanding-credit-consumption-in-the-manus-desktop-app",
+      "https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "genspark-super-app",
+    "name": "Genspark Super App",
+    "vendor": "Genspark",
+    "category": "work",
+    "monogram": "G",
+    "hue": 209,
+    "tagline": "同一桌面应用内使用 Super Agent、邮件和办公工具",
+    "url": "https://www.genspark.ai/download",
+    "freeTier": "免费账号在上笔失效后首次访问可获 100 credits，每笔有效 24 小时。漏领不补、余额不叠加。达到账号终身免费额度上限后停止发新积分，官方没有公布统一上限数值。",
+    "freeSource": "https://www.genspark.ai/helpcenter/credits-guide",
+    "freeKind": "official",
+    "pricing": "个人免费档可制作、展示和链接分享幻灯片。下载 PPTX、PDF 或导出 Google Slides 需支持导出的付费档。",
+    "priceSource": "https://www.genspark.ai/helpcenter/ai-slides",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日额度",
+      "终身上限",
+      "办公助手"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://www.genspark.ai/helpcenter/credits-guide",
+      "https://www.genspark.ai/helpcenter/membership-plans"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "zed-editor",
+    "name": "Zed",
+    "vendor": "Zed Industries",
+    "category": "work",
+    "monogram": "Z",
+    "hue": 211,
+    "tagline": "在桌面编辑器中用 Agent 改代码、查看差异和接受编辑建议",
+    "url": "https://zed.dev/download",
+    "freeTier": "可在 Account 页启动免绑卡的 Pro 试用，含 5 美元 GPT-6 Luna 托管模型用量。14 天到期或余额用尽时结束，以先到者为准。Zed 和 Delta 共用这笔额度。",
+    "freeSource": "https://zed.dev/pricing",
+    "freeKind": "official",
+    "pricing": "试用期的托管模型限 GPT-6 Luna，并包含不限次接受的编辑预测。付费 Pro 的模型费用按其定价页另计。",
+    "priceSource": "https://zed.dev/pricing",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "免绑卡",
+      "14 天试用",
+      "桌面编辑器"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://zed.dev/pricing"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "raycast-windows",
+    "name": "Raycast for Windows",
+    "vendor": "Raycast",
+    "category": "work",
+    "monogram": "R",
+    "hue": 355,
+    "tagline": "通过全局快捷键调用 AI、处理选中文本和执行桌面任务",
+    "url": "https://www.raycast.com/windows",
+    "freeTier": "符合条件的新账号可试用一次 Pro，获 500 AI credits，自发放日起 7 天有效。覆盖 Pro 模型。试用结束后普通免费版没有 AI 月度额度。",
+    "freeSource": "https://manual.raycast.com/billing",
+    "freeKind": "official",
+    "pricing": "Windows 客户端的普通登录试用无需信用卡。如果在结账时选择订阅 Pro，试用期结束会依所选周期收费，可提前在账号设置取消。",
+    "priceSource": "https://manual.raycast.com/billing",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "新人试用",
+      "7 天有效",
+      "桌面快捷键"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://www.raycast.com/pricing",
+      "https://manual.raycast.com/billing"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "taskade",
+    "name": "Taskade",
+    "vendor": "Taskade",
+    "category": "work",
+    "monogram": "T",
+    "hue": 8,
+    "tagline": "在同一工作区搭建应用、任务流程和 AI 助手",
+    "url": "https://www.taskade.com/downloads",
+    "freeTier": "免费账号没有月赠。到 Settings → Earn credits 完成桌面下载等任务可得 Extra Credits，单项金额查看账户页面，奖励不设到期日。邀请好友完成注册及邮箱验证时，由邀请人获分。",
+    "freeSource": "https://www.taskade.com/learn/account/referrals",
+    "freeKind": "official",
+    "pricing": "个人免费档最多 3 个应用、1 个 AI 助手。新账号通过任务赚取额度。",
+    "priceSource": "https://www.taskade.com/pricing",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "任务赠分",
+      "工作流"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://www.taskade.com/learn/account/referrals",
+      "https://www.taskade.com/pricing"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "freebuff-desktop",
+    "name": "Freebuff Desktop",
+    "vendor": "Freebuff",
+    "category": "work",
+    "monogram": "FB",
+    "hue": 151,
+    "tagline": "在本地项目中编写代码、修复问题并检查改动",
+    "url": "https://freebuff.com/desktop",
+    "freeTier": "中国大陆及香港的普通连接每日 5 个计量小时，VPN 或代理连接每日 4 小时，美国每日 30 小时。余额在账号设定时区的午夜刷新，未用额度不结转。实际可运行时长随模型倍率变化。",
+    "freeSource": "https://docs.freebuff.page/plans-and-allowances/",
+    "freeKind": "official",
+    "pricing": "广告支持的免费版无需绑卡，每次可运行一个会话。同一设备上的免费账号共用日额度，Windows 提供 x64 和 ARM64 客户端。",
+    "priceSource": "https://freebuff.com/plans",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日刷新",
+      "编程 Agent"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://freebuff.com/plans",
+      "https://docs.freebuff.page/plans-and-allowances/",
+      "https://freebuff.com/desktop",
+      "https://github.com/CodebuffAI/freebuff/blob/main/common/src/constants/freebuff-countries.ts"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "autohand-code",
+    "name": "Autohand Code Desktop",
+    "vendor": "Autohand",
+    "category": "work",
+    "monogram": "AH",
+    "hue": 225,
+    "tagline": "在桌面工作区运行编程 Agent、审阅差异并执行项目检查",
+    "url": "https://docs.autohand.ai/working-with-autohand-code/code/desktop",
+    "freeTier": "免费账户可调用 Fantail，每滚动 5 小时最多 15 积分，每月总上限 100 积分。每次成功的托管模型回复消耗 1 分，未用积分不结转。",
+    "freeSource": "https://docs.autohand.ai/getting-started/plans-and-pricing/usage-limits",
+    "freeKind": "official",
+    "pricing": "免费个人版每分钟最多 10 次请求，桌面端、网页和 CLI 共用额度。官方提供 Windows x64 客户端，并注明安装包尚未签名。",
+    "priceSource": "https://docs.autohand.ai/getting-started/plans-and-pricing",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "月度额度",
+      "编程 Agent"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://docs.autohand.ai/getting-started/plans-and-pricing/usage-limits",
+      "https://docs.autohand.ai/getting-started/plans-and-pricing",
+      "https://docs.autohand.ai/working-with-autohand-code/code/desktop/installation"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "zenflow-desktop",
+    "name": "Zenflow Desktop",
+    "vendor": "Zencoder",
+    "category": "work",
+    "monogram": "ZF",
+    "hue": 20,
+    "tagline": "在桌面上分阶段规划、实现和审查代码，并协调多个 Agent",
+    "url": "https://zencoder.ai/download",
+    "freeTier": "获准参加 Pro 试用的账号可用 5,000 积分，最多 7 天。积分用尽或试用到期时结束，每人限一个试用账号。",
+    "freeSource": "https://zencoder.ai/pricing",
+    "freeKind": "official",
+    "pricing": "绑卡要求以注册时的个人试用条款为准。要求提供付款方式的试用如未在结束前取消，会转为所示付费套餐并扣款。Windows 客户端支持 x64。",
+    "priceSource": "https://zencoder.ai/legal/terms-of-service",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "限时试用",
+      "编程 Agent"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://zencoder.ai/pricing",
+      "https://zencoder.ai/legal/terms-of-service",
+      "https://zencoder.ai/download"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "nami-work",
+    "name": "纳米 Work",
+    "vendor": "360",
+    "category": "work",
+    "monogram": "纳米",
+    "hue": 149,
+    "tagline": "在 Windows 本机整理文档、分析表格、制作演示文稿",
+    "url": "https://work.n.cn/",
+    "freeTier": "9 月 2 日生效的个人版方案列明新用户注册赠 100 个算力豆，7 天有效。官方未标注注册礼结束日期，截至 12 月 10 日尚无当月到账实测，以客户端显示为准。11 月另有面向部分账号的超级助理体验包，可在「我的 → 算力包」查收，到账后 7 天有效。",
+    "freeSource": "https://bbs.360.cn/thread-16185605-1-1.html",
+    "freeKind": "official",
+    "pricing": "畅享版首 7 天 9.9 元，含 200 个算力豆，到期按 39 元/月续费。增强版 69 元/月，专业版 139 元/月，旗舰版 699 元/月。云电脑另计费。",
+    "priceSource": "https://work.n.cn/",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "新人注册",
+      "7 天有效",
+      "桌面办公"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://bbs.360.cn/thread-16185605-1-1.html",
+      "https://bbs.360.cn/thread-16189058-1-1.html",
+      "https://baoku.360.cn/qbfl/600024178.html"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "coze-cn",
+    "name": "扣子（TRAE 轻量版）",
+    "vendor": "字节跳动",
+    "category": "work",
+    "monogram": "扣子",
+    "hue": 237,
+    "tagline": "用独立 Windows 桌面端调度多个 Agent，授权后可处理本地文件",
+    "url": "https://www.coze.cn/overview",
+    "freeTier": "2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），个人免费版每天登录可领 120 积分，每个账号每天一次。12 月 11 日起更名为 TRAE 轻量版。登录轻量版时可选择绑定 TRAE 账号，绑定后两端共享积分余额。",
+    "freeSource": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+    "freeKind": "official",
+    "pricing": "个人免费版可参与登录活动。品牌升级后，付费套餐更名为 Lite、Pro、Pro+、Ultra。启用账号绑定后，订阅积分、增购积分与奖励积分合并，两端会员权益也可通用。",
+    "priceSource": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日登录",
+      "限时活动",
+      "桌面办公"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "https://docs.coze.cn/guides_coze_points_activity_rules",
+      "https://docs.coze.cn/what_is_coze"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
   }
 ];
