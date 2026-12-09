@@ -1,6 +1,6 @@
 # 我的 AI 订阅手账
 
-个人订阅档案静态站：把站长实际在用的 16 个 AI 编程订阅、模型 API 与办公 / 设计 Agent 记成一册 ——
+个人订阅档案静态站：把站长实际在用的 AI 编程订阅、模型 API 与办公 / 设计 Agent 记成一册 ——
 **注册入口、免费额度、邀请送积分福利、个人评测**，外加一个每日自动从官网核对优惠信息的 GitHub Actions 工作流。
 
 纯静态、零依赖、无构建：`index.html` + `assets/` + `data/` 直接托管 GitHub Pages。
@@ -74,7 +74,7 @@ node scripts/update-promos.mjs    # 手动跑一次官网优惠抓取，生成 d
 index.html                  页面骨架（含站长编辑对话框）
 assets/style.css            纸墨朱砂设计系统（Tokens 单一真源，深 / 浅主题）
 assets/app.js               渲染 / 搜索筛选 / 复制 / 主题 / 站长编辑与导出
-data/sites.js               人工维护：16 个平台档案（入口 / 额度 / 邀请 / 评测）
+data/sites.js               人工维护：平台档案（入口 / 额度 / 邀请 / 评测）
 data/promos.js              自动生成：官网优惠快照
 scripts/update-promos.mjs   抓取脚本（Node >= 18，零依赖）
 scripts/preview.mjs         本地静态预览服务器
