@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2026-12-08T07:32:05.474Z · run actions-48011387968
+// 生成时间 2026-12-09T06:35:22.818Z · run actions-48244860737
 globalThis.PROMOS = {
-  "generatedAt": "2026-12-08T07:32:05.474Z",
-  "run": "actions-48011387968",
+  "generatedAt": "2026-12-09T06:35:22.818Z",
+  "run": "actions-48244860737",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:48.842Z"
+      "fetchedAt": "2026-12-09T06:35:00.730Z"
     },
     {
       "siteId": "glm",
@@ -27,9 +27,9 @@ globalThis.PROMOS = {
         "订阅套餐后，在上述工具中调用 GLM 模型，按接入指南配置即可使用套餐额度。",
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
-      "hash": "276c6519f05465e7",
+      "hash": "ea0708f3578a43fd",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:31:48.901Z"
+      "fetchedAt": "2026-12-09T06:35:00.785Z"
     },
     {
       "siteId": "kimi",
@@ -40,7 +40,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f21c70aeb7fcb92a",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:48.903Z"
+      "fetchedAt": "2026-12-09T06:35:00.787Z"
     },
     {
       "siteId": "kimi",
@@ -51,9 +51,9 @@ globalThis.PROMOS = {
       "snippets": [
         "文件相关接口（文件内容抽取/文件存储） 限时免费 ，即您只上传并抽取文档时，文件接口本身不产生费用。"
       ],
-      "hash": "d4605518ec64d42b",
+      "hash": "5b4b4621f1aeaf12",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:31:48.904Z"
+      "fetchedAt": "2026-12-09T06:35:00.788Z"
     },
     {
       "siteId": "minimax",
@@ -62,9 +62,9 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "MiniMax",
       "snippets": [],
-      "hash": "dbb97829045acbe2",
+      "hash": "d98f06fb3a114ff1",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:31:51.407Z"
+      "fetchedAt": "2026-12-09T06:35:03.447Z"
     },
     {
       "siteId": "minimax",
@@ -77,9 +77,9 @@ globalThis.PROMOS = {
         "其他模型同时消耗 5 小时额度和周额度。",
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同，其中视频生成的消耗远高于文本，经常生成视频时额度会用得更快。"
       ],
-      "hash": "d18fc2387bb56e08",
+      "hash": "e9e3a095adf7361d",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:31:51.409Z"
+      "fetchedAt": "2026-12-09T06:35:03.448Z"
     },
     {
       "siteId": "mimo",
@@ -90,7 +90,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:51.411Z"
+      "fetchedAt": "2026-12-09T06:35:03.449Z"
     },
     {
       "siteId": "trae",
@@ -101,7 +101,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:51.412Z",
+      "fetchedAt": "2026-12-09T06:35:03.451Z",
       "error": "HTTP 403"
     },
     {
@@ -116,9 +116,9 @@ globalThis.PROMOS = {
         "Qoder CN 采用 Credits 进行计量。",
         "每种付费方案均包含特定数量的 Credits。"
       ],
-      "hash": "44ca61cd51fd01cb",
-      "changed": false,
-      "fetchedAt": "2026-12-08T07:31:56.517Z"
+      "hash": "365ba041e55ef899",
+      "changed": true,
+      "fetchedAt": "2026-12-09T06:35:14.887Z"
     },
     {
       "siteId": "qoder",
@@ -129,7 +129,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:56.519Z"
+      "fetchedAt": "2026-12-09T06:35:14.889Z"
     },
     {
       "siteId": "raccoon",
@@ -145,7 +145,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f781c6f8c42c9c5c",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:56.520Z"
+      "fetchedAt": "2026-12-09T06:35:14.890Z"
     },
     {
       "siteId": "raccoon",
@@ -160,7 +160,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b1ca83fa36e2dcd1",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:31:56.522Z"
+      "fetchedAt": "2026-12-09T06:35:14.891Z"
     },
     {
       "siteId": "loomy",
@@ -171,7 +171,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:32:00.187Z",
+      "fetchedAt": "2026-12-09T06:35:18.473Z",
       "error": "ENOTFOUND"
     },
     {
@@ -183,9 +183,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Free models 03 Add more models Bring your own subscription, or use OpenCode Go's curated models from $10/month."
       ],
-      "hash": "122384c686f15561",
+      "hash": "2a3b85c80d67d440",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:32:00.189Z"
+      "fetchedAt": "2026-12-09T06:35:18.475Z"
     },
     {
       "siteId": "opencode",
@@ -196,12 +196,12 @@ globalThis.PROMOS = {
       "snippets": [
         "Nemotron 3.5 Lightning Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data.",
         "Nemotron 3.5 Super VL Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data.",
-        "Tinsel Alpha Free is a stealth model that’s free on OpenCode for a limited time.",
+        "Muse Ember 1.1 Free is free on OpenCode for a limited time.",
         "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time."
       ],
-      "hash": "9e9c3802657958ce",
+      "hash": "815235dc77f8daa2",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:32:00.190Z"
+      "fetchedAt": "2026-12-09T06:35:18.476Z"
     },
     {
       "siteId": "commandcode",
@@ -215,9 +215,9 @@ globalThis.PROMOS = {
         "Command Code - The best coding agent for open models Docs Features Pricing Contact MOAT GOAT Sign Up Command Code raised $5M seed.",
         "GOAT $10 /mo with up to $100 credits ~50 models (best low cost coding plan) Meet the coding agent built for open models ."
       ],
-      "hash": "c63987f7424744da",
-      "changed": false,
-      "fetchedAt": "2026-12-08T07:32:00.191Z"
+      "hash": "a58b07921b854cd6",
+      "changed": true,
+      "fetchedAt": "2026-12-09T06:35:18.477Z"
     },
     {
       "siteId": "devin",
@@ -226,9 +226,9 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "Devin: the autonomous software engineer",
       "snippets": [],
-      "hash": "6b982ccecc3ef49d",
+      "hash": "e27e9a2ee8c9ad31",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:32:02.323Z"
+      "fetchedAt": "2026-12-09T06:35:20.477Z"
     },
     {
       "siteId": "devin",
@@ -240,9 +240,9 @@ globalThis.PROMOS = {
         "Teams has no per-member allowance: every member's usage draws from the team's shared on-demand credits.",
         "How does Teams pricing work? Teams is a flat $80/month for up to 100 members, with no per-seat price."
       ],
-      "hash": "855caf205a67073f",
+      "hash": "e283aa11028a1c4a",
       "changed": true,
-      "fetchedAt": "2026-12-08T07:32:02.324Z"
+      "fetchedAt": "2026-12-09T06:35:20.478Z"
     },
     {
       "siteId": "copilot",
@@ -258,7 +258,7 @@ globalThis.PROMOS = {
       ],
       "hash": "90186987283bcde1",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:32:02.325Z"
+      "fetchedAt": "2026-12-09T06:35:20.479Z"
     },
     {
       "siteId": "copilot",
@@ -274,7 +274,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aee1ab6f4035dabc",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:32:02.326Z"
+      "fetchedAt": "2026-12-09T06:35:20.480Z"
     },
     {
       "siteId": "sensenova",
@@ -288,7 +288,7 @@ globalThis.PROMOS = {
       ],
       "hash": "be0167f50afb2d73",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:32:02.959Z"
+      "fetchedAt": "2026-12-09T06:35:21.101Z"
     },
     {
       "siteId": "gemini",
@@ -303,8 +303,8 @@ globalThis.PROMOS = {
         "$13.50 starting January 1, 2027. --- * Context caching price * Free of charge * $0.135 through December 31, 2026."
       ],
       "hash": "ac6441856c11a849",
-      "changed": true,
-      "fetchedAt": "2026-12-08T07:32:02.960Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T06:35:21.102Z"
     },
     {
       "siteId": "workbuddy",
@@ -315,18 +315,23 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2026-12-08T07:32:02.961Z"
+      "fetchedAt": "2026-12-09T06:35:21.103Z"
     },
     {
       "siteId": "opendesign",
       "url": "https://opendesign.ai/",
       "status": "ok",
-      "kind": "spa",
-      "title": "",
-      "snippets": [],
-      "hash": "e3b0c44298fc1c14",
-      "changed": false,
-      "fetchedAt": "2026-12-08T07:32:02.962Z"
+      "kind": "text",
+      "title": "OpenDesign — Best Open Source Claude Design Alternative",
+      "snippets": [
+        "Design your way.  Download  Star on GitHub FAQS Is OpenDesign free? + The desktop app is free and open source under Apache-2.0.",
+        "OpenDesign account required Usage draws on your plan's monthly model credits Free covers local agents and BYOK.",
+        "Compare OpenDesign Plans Free to Start.",
+        "Free The full desktop app, with your local coding agent or your own API key."
+      ],
+      "hash": "4584e7a921bf8690",
+      "changed": true,
+      "fetchedAt": "2026-12-09T06:35:21.104Z"
     }
   ]
 };
