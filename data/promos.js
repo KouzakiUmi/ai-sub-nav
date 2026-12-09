@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2026-12-09T21:46:40.602Z · run actions-48412776779
+// 生成时间 2026-12-09T22:24:54.580Z · run actions-48419760695
 globalThis.PROMOS = {
-  "generatedAt": "2026-12-09T21:46:40.602Z",
-  "run": "actions-48412776779",
+  "generatedAt": "2026-12-09T22:24:54.580Z",
+  "run": "actions-48419760695",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:45:59.759Z"
+      "fetchedAt": "2026-12-09T22:24:05.019Z"
     },
     {
       "siteId": "glm",
@@ -28,8 +28,8 @@ globalThis.PROMOS = {
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
       "hash": "c3839cef9ba1d5c4",
-      "changed": true,
-      "fetchedAt": "2026-12-09T21:45:59.817Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:05.066Z"
     },
     {
       "siteId": "kimi",
@@ -40,7 +40,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f21c70aeb7fcb92a",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:45:59.819Z"
+      "fetchedAt": "2026-12-09T22:24:05.067Z"
     },
     {
       "siteId": "kimi",
@@ -54,8 +54,8 @@ globalThis.PROMOS = {
         "响应中的被邀请人联系方式已脱敏，与列表端点口径一致。"
       ],
       "hash": "3b1351a8dbdecade",
-      "changed": true,
-      "fetchedAt": "2026-12-09T21:45:59.820Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:05.067Z"
     },
     {
       "siteId": "kimi",
@@ -71,7 +71,7 @@ globalThis.PROMOS = {
       ],
       "hash": "c29cbdebc08d2002",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:02.303Z"
+      "fetchedAt": "2026-12-09T22:24:07.340Z"
     },
     {
       "siteId": "minimax",
@@ -82,7 +82,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "dbb97829045acbe2",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:02.304Z"
+      "fetchedAt": "2026-12-09T22:24:07.341Z"
     },
     {
       "siteId": "minimax",
@@ -96,8 +96,8 @@ globalThis.PROMOS = {
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同，其中视频生成的消耗远高于文本，经常生成视频时额度会用得更快。"
       ],
       "hash": "622892602ea2d63f",
-      "changed": true,
-      "fetchedAt": "2026-12-09T21:46:02.305Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:07.341Z"
     },
     {
       "siteId": "minimax",
@@ -109,8 +109,8 @@ globalThis.PROMOS = {
         "In usage settings, you can check your current subscription plan, credit balance, quota usage, and invoice or billing entries."
       ],
       "hash": "a0ebb0e3882f9979",
-      "changed": true,
-      "fetchedAt": "2026-12-09T21:46:02.307Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:07.342Z"
     },
     {
       "siteId": "mimo",
@@ -121,7 +121,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:04.829Z"
+      "fetchedAt": "2026-12-09T22:24:09.371Z"
     },
     {
       "siteId": "mimo",
@@ -137,7 +137,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e0f50e62fd84d067",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:04.831Z"
+      "fetchedAt": "2026-12-09T22:24:09.373Z"
     },
     {
       "siteId": "trae",
@@ -148,7 +148,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:04.832Z",
+      "fetchedAt": "2026-12-09T22:24:09.374Z",
       "error": "HTTP 403"
     },
     {
@@ -165,7 +165,7 @@ globalThis.PROMOS = {
       ],
       "hash": "07ab65887ad27175",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:04.833Z"
+      "fetchedAt": "2026-12-09T22:24:09.375Z"
     },
     {
       "siteId": "trae",
@@ -181,7 +181,7 @@ globalThis.PROMOS = {
       ],
       "hash": "6953845fc16e1b77",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:06.693Z"
+      "fetchedAt": "2026-12-09T22:24:10.992Z"
     },
     {
       "siteId": "qoder",
@@ -197,7 +197,7 @@ globalThis.PROMOS = {
       ],
       "hash": "365ba041e55ef899",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:06.694Z"
+      "fetchedAt": "2026-12-09T22:24:10.993Z"
     },
     {
       "siteId": "qoder",
@@ -208,7 +208,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:06.695Z"
+      "fetchedAt": "2026-12-09T22:24:10.994Z"
     },
     {
       "siteId": "qoder",
@@ -223,8 +223,8 @@ globalThis.PROMOS = {
         "​ 常见问题 ​ 体验版（免费）用户还能领取吗？"
       ],
       "hash": "d3513dc279da2319",
-      "changed": true,
-      "fetchedAt": "2026-12-09T21:46:06.696Z"
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:10.994Z"
     },
     {
       "siteId": "qoder",
@@ -240,7 +240,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ef67e1953610ad2e",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:09.614Z"
+      "fetchedAt": "2026-12-09T22:24:13.258Z"
     },
     {
       "siteId": "qoder",
@@ -256,7 +256,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b5f6a2b2628bd4e8",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:09.616Z"
+      "fetchedAt": "2026-12-09T22:24:13.259Z"
     },
     {
       "siteId": "raccoon",
@@ -272,7 +272,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f781c6f8c42c9c5c",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:09.616Z"
+      "fetchedAt": "2026-12-09T22:24:13.259Z"
     },
     {
       "siteId": "raccoon",
@@ -287,7 +287,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b1ca83fa36e2dcd1",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:09.617Z"
+      "fetchedAt": "2026-12-09T22:24:13.260Z"
     },
     {
       "siteId": "raccoon",
@@ -298,7 +298,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "2794435ae944a50c",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:11.857Z"
+      "fetchedAt": "2026-12-09T22:24:15.178Z"
     },
     {
       "siteId": "raccoon",
@@ -314,7 +314,7 @@ globalThis.PROMOS = {
       ],
       "hash": "048732381772a7b5",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:11.859Z"
+      "fetchedAt": "2026-12-09T22:24:15.180Z"
     },
     {
       "siteId": "loomy",
@@ -325,7 +325,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "c012ec6ebc2ed8cc",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:11.859Z"
+      "fetchedAt": "2026-12-09T22:24:15.180Z"
     },
     {
       "siteId": "loomy",
@@ -341,7 +341,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0bb31fa532b80ed6",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:11.860Z"
+      "fetchedAt": "2026-12-09T22:24:15.181Z"
     },
     {
       "siteId": "loomy",
@@ -354,7 +354,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f45f060f731d4eb7",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:13.752Z"
+      "fetchedAt": "2026-12-09T22:24:16.867Z"
     },
     {
       "siteId": "opencode",
@@ -367,7 +367,7 @@ globalThis.PROMOS = {
       ],
       "hash": "2a3b85c80d67d440",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:13.753Z"
+      "fetchedAt": "2026-12-09T22:24:16.868Z"
     },
     {
       "siteId": "opencode",
@@ -383,7 +383,7 @@ globalThis.PROMOS = {
       ],
       "hash": "815235dc77f8daa2",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:13.754Z"
+      "fetchedAt": "2026-12-09T22:24:16.869Z"
     },
     {
       "siteId": "commandcode",
@@ -399,7 +399,7 @@ globalThis.PROMOS = {
       ],
       "hash": "a58b07921b854cd6",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:13.755Z"
+      "fetchedAt": "2026-12-09T22:24:16.870Z"
     },
     {
       "siteId": "devin",
@@ -410,7 +410,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e27e9a2ee8c9ad31",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:14.470Z"
+      "fetchedAt": "2026-12-09T22:24:17.398Z"
     },
     {
       "siteId": "devin",
@@ -424,7 +424,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e283aa11028a1c4a",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:14.471Z"
+      "fetchedAt": "2026-12-09T22:24:17.399Z"
     },
     {
       "siteId": "copilot",
@@ -440,7 +440,7 @@ globalThis.PROMOS = {
       ],
       "hash": "90186987283bcde1",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:14.472Z"
+      "fetchedAt": "2026-12-09T22:24:17.400Z"
     },
     {
       "siteId": "copilot",
@@ -456,7 +456,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aee1ab6f4035dabc",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:14.472Z"
+      "fetchedAt": "2026-12-09T22:24:17.400Z"
     },
     {
       "siteId": "sensenova",
@@ -470,7 +470,7 @@ globalThis.PROMOS = {
       ],
       "hash": "be0167f50afb2d73",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:15.482Z"
+      "fetchedAt": "2026-12-09T22:24:18.300Z"
     },
     {
       "siteId": "gemini",
@@ -486,7 +486,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ac6441856c11a849",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:15.484Z"
+      "fetchedAt": "2026-12-09T22:24:18.301Z"
     },
     {
       "siteId": "workbuddy",
@@ -497,7 +497,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:15.485Z"
+      "fetchedAt": "2026-12-09T22:24:18.302Z"
     },
     {
       "siteId": "workbuddy",
@@ -513,7 +513,7 @@ globalThis.PROMOS = {
       ],
       "hash": "878c0ddb30b765cd",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:15.486Z"
+      "fetchedAt": "2026-12-09T22:24:18.302Z"
     },
     {
       "siteId": "workbuddy",
@@ -529,7 +529,7 @@ globalThis.PROMOS = {
       ],
       "hash": "7557818714eb9397",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:17.532Z"
+      "fetchedAt": "2026-12-09T22:24:20.107Z"
     },
     {
       "siteId": "workbuddy",
@@ -540,7 +540,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:17.532Z"
+      "fetchedAt": "2026-12-09T22:24:20.107Z"
     },
     {
       "siteId": "opendesign",
@@ -556,7 +556,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4584e7a921bf8690",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:17.532Z"
+      "fetchedAt": "2026-12-09T22:24:20.108Z"
     },
     {
       "siteId": "dumate",
@@ -572,7 +572,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0fe68e008e5850f0",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:17.533Z"
+      "fetchedAt": "2026-12-09T22:24:20.108Z"
     },
     {
       "siteId": "doubao-work",
@@ -588,7 +588,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aa0cb7a5e5cc4067",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:19.778Z"
+      "fetchedAt": "2026-12-09T22:24:22.101Z"
     },
     {
       "siteId": "lobsterai",
@@ -602,7 +602,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4124d83a4623ec15",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:19.779Z"
+      "fetchedAt": "2026-12-09T22:24:22.102Z"
     },
     {
       "siteId": "lobsterai",
@@ -613,7 +613,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5b74c9a51196be81",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:19.780Z"
+      "fetchedAt": "2026-12-09T22:24:22.103Z"
     },
     {
       "siteId": "lobsterai",
@@ -624,7 +624,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:19.781Z",
+      "fetchedAt": "2026-12-09T22:24:22.104Z",
       "error": "HTTP 406"
     },
     {
@@ -636,7 +636,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "26f6416e7d59f784",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:22.661Z"
+      "fetchedAt": "2026-12-09T22:24:23.958Z"
     },
     {
       "siteId": "phanthywork",
@@ -649,7 +649,7 @@ globalThis.PROMOS = {
       ],
       "hash": "64fa8d4cd99cbc44",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:22.662Z"
+      "fetchedAt": "2026-12-09T22:24:23.959Z"
     },
     {
       "siteId": "phanthywork",
@@ -665,7 +665,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4d93a81b8a2b700d",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:22.663Z"
+      "fetchedAt": "2026-12-09T22:24:23.960Z"
     },
     {
       "siteId": "qwenwork",
@@ -678,7 +678,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4284130a16dbd918",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:22.664Z"
+      "fetchedAt": "2026-12-09T22:24:23.961Z"
     },
     {
       "siteId": "qwenwork",
@@ -694,7 +694,7 @@ globalThis.PROMOS = {
       ],
       "hash": "6a4fd35179f96577",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:24.801Z"
+      "fetchedAt": "2026-12-09T22:24:26.328Z"
     },
     {
       "siteId": "qwenwork",
@@ -710,7 +710,7 @@ globalThis.PROMOS = {
       ],
       "hash": "030755314e917107",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:24.802Z"
+      "fetchedAt": "2026-12-09T22:24:26.329Z"
     },
     {
       "siteId": "qwenwork",
@@ -726,7 +726,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d6a91da4fffd57b2",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:24.803Z"
+      "fetchedAt": "2026-12-09T22:24:26.330Z"
     },
     {
       "siteId": "officeace",
@@ -741,7 +741,7 @@ globalThis.PROMOS = {
       ],
       "hash": "6dbeec6432f3a9e5",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:24.804Z"
+      "fetchedAt": "2026-12-09T22:24:26.331Z"
     },
     {
       "siteId": "officeace",
@@ -752,7 +752,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "fae74865800caa74",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:26.164Z"
+      "fetchedAt": "2026-12-09T22:24:27.678Z"
     },
     {
       "siteId": "codearts",
@@ -768,7 +768,7 @@ globalThis.PROMOS = {
       ],
       "hash": "a210d55cc4cb5c56",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:26.165Z"
+      "fetchedAt": "2026-12-09T22:24:27.679Z"
     },
     {
       "siteId": "codearts",
@@ -784,7 +784,7 @@ globalThis.PROMOS = {
       ],
       "hash": "20ff2d0b01b75abd",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:26.166Z"
+      "fetchedAt": "2026-12-09T22:24:27.679Z"
     },
     {
       "siteId": "zcode",
@@ -800,7 +800,7 @@ globalThis.PROMOS = {
       ],
       "hash": "770a72b295bc3dce",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:26.166Z"
+      "fetchedAt": "2026-12-09T22:24:27.680Z"
     },
     {
       "siteId": "zcode",
@@ -813,7 +813,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ddfaa455f3db702d",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:28.123Z"
+      "fetchedAt": "2026-12-09T22:24:29.200Z"
     },
     {
       "siteId": "autoclaw",
@@ -824,7 +824,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "c423965e1f66fee5",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:28.124Z"
+      "fetchedAt": "2026-12-09T22:24:29.201Z"
     },
     {
       "siteId": "autoclaw",
@@ -837,7 +837,7 @@ globalThis.PROMOS = {
       ],
       "hash": "50e88d2b6a98c8ce",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:28.125Z"
+      "fetchedAt": "2026-12-09T22:24:29.202Z"
     },
     {
       "siteId": "autoclaw",
@@ -851,7 +851,7 @@ globalThis.PROMOS = {
       ],
       "hash": "9294aa9b17a58f58",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:28.125Z"
+      "fetchedAt": "2026-12-09T22:24:29.202Z"
     },
     {
       "siteId": "stepfun",
@@ -862,7 +862,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f061a32890b1ca30",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:30.939Z"
+      "fetchedAt": "2026-12-09T22:24:31.922Z"
     },
     {
       "siteId": "joyclaw",
@@ -873,7 +873,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "3e545c5140fb1c9e",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:30.940Z"
+      "fetchedAt": "2026-12-09T22:24:31.923Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -889,7 +889,7 @@ globalThis.PROMOS = {
       ],
       "hash": "956b17e09b299164",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:30.941Z"
+      "fetchedAt": "2026-12-09T22:24:31.924Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -900,7 +900,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "28bb20f80dad441c",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:30.941Z"
+      "fetchedAt": "2026-12-09T22:24:31.924Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -915,7 +915,7 @@ globalThis.PROMOS = {
       ],
       "hash": "517f94bf8bb35765",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:33.540Z"
+      "fetchedAt": "2026-12-09T22:24:34.280Z"
     },
     {
       "siteId": "astudio",
@@ -931,7 +931,7 @@ globalThis.PROMOS = {
       ],
       "hash": "da42571b18570fc8",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:33.541Z"
+      "fetchedAt": "2026-12-09T22:24:34.281Z"
     },
     {
       "siteId": "astudio",
@@ -945,7 +945,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e284fc88bb1e659b",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:33.542Z"
+      "fetchedAt": "2026-12-09T22:24:34.282Z"
     },
     {
       "siteId": "deepai-code",
@@ -961,7 +961,7 @@ globalThis.PROMOS = {
       ],
       "hash": "487ed736c6bc4d87",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:33.542Z"
+      "fetchedAt": "2026-12-09T22:24:34.282Z"
     },
     {
       "siteId": "deepai-code",
@@ -977,7 +977,7 @@ globalThis.PROMOS = {
       ],
       "hash": "290b9082f09a77f1",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:34.974Z"
+      "fetchedAt": "2026-12-09T22:24:35.875Z"
     },
     {
       "siteId": "today-ai",
@@ -990,7 +990,7 @@ globalThis.PROMOS = {
       ],
       "hash": "fd50b4d962815cc2",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:34.975Z"
+      "fetchedAt": "2026-12-09T22:24:35.876Z"
     },
     {
       "siteId": "today-ai",
@@ -1003,7 +1003,7 @@ globalThis.PROMOS = {
       ],
       "hash": "2692dfef426c65e4",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:34.976Z"
+      "fetchedAt": "2026-12-09T22:24:35.876Z"
     },
     {
       "siteId": "today-ai",
@@ -1017,7 +1017,7 @@ globalThis.PROMOS = {
       ],
       "hash": "60a7b1ffbc4b776e",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:34.977Z"
+      "fetchedAt": "2026-12-09T22:24:35.877Z"
     },
     {
       "siteId": "perch-ai",
@@ -1033,7 +1033,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5c8924a585c3df49",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:37.852Z"
+      "fetchedAt": "2026-12-09T22:24:38.905Z"
     },
     {
       "siteId": "perch-ai",
@@ -1046,7 +1046,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0cae53c082513b41",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:37.854Z"
+      "fetchedAt": "2026-12-09T22:24:38.906Z"
     },
     {
       "siteId": "teleagent",
@@ -1062,7 +1062,7 @@ globalThis.PROMOS = {
       ],
       "hash": "eb8c824adb14b6c1",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:37.854Z"
+      "fetchedAt": "2026-12-09T22:24:38.906Z"
     },
     {
       "siteId": "teleagent",
@@ -1078,7 +1078,404 @@ globalThis.PROMOS = {
       ],
       "hash": "206bc5640dc4df5d",
       "changed": false,
-      "fetchedAt": "2026-12-09T21:46:37.855Z"
+      "fetchedAt": "2026-12-09T22:24:38.907Z"
+    },
+    {
+      "siteId": "kiro",
+      "url": "https://kiro.dev/pricing/",
+      "status": "ok",
+      "kind": "text",
+      "title": "Pricing - Kiro",
+      "snippets": [
+        "If you go back to Kiro Free, your unused trial credits carry over, but you can only spend them on free-tier models.",
+        "The free trial applies only to your first upgrade.",
+        "New users can start with the perpetual Kiro Free tier, which includes 50 credits per month.",
+        "The Free Tier includes access to open weight models and Claude Sonnet 4.5, with limits."
+      ],
+      "hash": "c6f62a42baad3638",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:42.689Z"
+    },
+    {
+      "siteId": "manus-desktop",
+      "url": "https://help.manus.im/en/articles/14134826-understanding-credit-consumption-in-the-manus-desktop-app",
+      "status": "ok",
+      "kind": "text",
+      "title": "Understanding Credit Consumption in the Manus Desktop App | Manus Help Center",
+      "snippets": [
+        "The desktop application itself does not have a separate, fixed credit bundle.",
+        "There is no additional credit allocation for installing or using the desktop app.",
+        "Does the Desktop App Consume Credits Automatically? No.",
+        "The Manus Desktop App does not consume credits simply by being open or running in the background on your computer."
+      ],
+      "hash": "5614d694a60fdd9c",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:42.690Z"
+    },
+    {
+      "siteId": "manus-desktop",
+      "url": "https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed",
+      "status": "ok",
+      "kind": "text",
+      "title": "What should I do if my daily refresh credits have not refreshed? | Manus Help Center",
+      "snippets": [
+        "Free users can use up to 1,500 daily free credits per month .",
+        "Regarding daily credits, you need to log in to Manus every day to claim 300 free credits.",
+        "If your daily free credits still haven’t refreshed after checking the information above, please contact support so we can investigate.",
+        "These credits reward you for being an active member of the Manus community, and we want to ensure you receive them reliably."
+      ],
+      "hash": "f2f7a0d5ab837a7d",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:42.690Z"
+    },
+    {
+      "siteId": "genspark-super-app",
+      "url": "https://www.genspark.ai/helpcenter/credits-guide",
+      "status": "ok",
+      "kind": "text",
+      "title": "Credits Guide | Genspark Help Center",
+      "snippets": [
+        "Free accounts have a lifetime allowance of free credits.",
+        "On a Team, the weekly Free Quota for covered Standard-mode agent work is separate from the AI Chat and AI Image allowances.",
+        "When credits replenish Plan Refresh schedule Free 100 credits/day.",
+        "Daily free credits."
+      ],
+      "hash": "4a51b680dbd9fc7a",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:42.691Z"
+    },
+    {
+      "siteId": "genspark-super-app",
+      "url": "https://www.genspark.ai/helpcenter/membership-plans",
+      "status": "ok",
+      "kind": "text",
+      "title": "Membership Plans | Genspark Help Center",
+      "snippets": [
+        "A Free account has no Free Quota, so there's no weekly allowance of credit-free turns the way personal Go, Plus and Pro accounts have.",
+        "After that, your account reverts to the Free plan (100 daily credits until your lifetime free-credit allowance is used up).",
+        "Free Plan Every Genspark account starts on the Free plan.",
+        "A file made free during a promotion is marked Free and can be downloaded."
+      ],
+      "hash": "2b1e7f7f69b0985d",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:44.182Z"
+    },
+    {
+      "siteId": "zed-editor",
+      "url": "https://zed.dev/pricing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Zed — Pricing",
+      "snippets": [
+        "How does the free trial work? We offer a 14-day free trial of Pro with $5 of GPT-6 Luna usage and unlimited accepted edit predictions.",
+        "Can I trial Business before committing? Business doesn't currently have a free trial.",
+        "GPT-6 Luna is the only hosted model available during the free trial.",
+        "Free forever."
+      ],
+      "hash": "5039c3ab86f8f2fe",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:44.183Z"
+    },
+    {
+      "siteId": "raycast-windows",
+      "url": "https://www.raycast.com/pricing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Raycast Pricing: Free and Pro Plans with AI",
+      "snippets": [
+        "Is the free Team plan a trial? No, the free plan for Teams doesn't expire, and isn't a trial.",
+        "Free trial credits expire 7 days after they're granted, and if you upgrade during the trial, they're used before your monthly credits.",
+        "The launcher, extensions, snippets and window management stay free, so you can start on the free plan and upgrade when you need more.",
+        "Eligible new accounts can start a free Pro trial with access to Pro models."
+      ],
+      "hash": "b0cc108d988f88f8",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:44.183Z"
+    },
+    {
+      "siteId": "raycast-windows",
+      "url": "https://manual.raycast.com/billing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Billing | Raycast Manual",
+      "snippets": [
+        "Trial period Free trials apply to the Pro plan only.",
+        "For the Pro plan, which comes with a 7-day free trial, billing starts on the day the trial ends.",
+        "To try Dictation , you get a one-time allowance of 2,000 free words.",
+        "Teams Free isn't a trial and doesn't expire, so you can use it for as long as you want."
+      ],
+      "hash": "a6ea89e2356ea1ec",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:44.184Z"
+    },
+    {
+      "siteId": "taskade",
+      "url": "https://www.taskade.com/learn/account/referrals",
+      "status": "ok",
+      "kind": "text",
+      "title": "Earn AI Credits by Inviting Friends | Taskade AI",
+      "snippets": [
+        "Compare the Free plan : Read Is Taskade Free? .",
+        "TL;DR: Open Settings → Earn credits , and under Invite Friends , click Copy to copy your referral link.",
+        "Requirement Details Plan Free.",
+        "The settings menu shows Earn credits on the Free plan when you own no paid plan."
+      ],
+      "hash": "ed9f734f8aaaa477",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:45.636Z"
+    },
+    {
+      "siteId": "taskade",
+      "url": "https://www.taskade.com/pricing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Pricing &amp; Plans | Taskade AI",
+      "snippets": [
+        "Individual Teams Free For your first apps $0 /mo Free forever · 2 users included You and 1 teammate can build together in your workspaces.",
+        "Earn free AI credits instead: invite a friend or a teammate, or share Taskade on social media.",
+        "Clone 1,000+ free app kits Pick from 1,000+ free app kits in the Taskade App Factory.",
+        "Start building → Why upgrade from Free to Pro? Free is for exploration."
+      ],
+      "hash": "20f6e3b1efae56ab",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:45.638Z"
+    },
+    {
+      "siteId": "freebuff-desktop",
+      "url": "https://freebuff.com/plans",
+      "status": "ok",
+      "kind": "text",
+      "title": "Freebuff Plans: Free unlimited AI and paid plans",
+      "snippets": [
+        "How good are the free models? Freebuff’s recommended free model, DeepSeek V4.1 Flash, performs at the level of Claude Opus 5 on benchmarks.",
+        "Is Freebuff free? Yes.",
+        "Freebuff gives you free unlimited usage of powerful coding models with no credits to buy, no API key and no monthly cap.",
+        "Most developers use Freebuff completely free."
+      ],
+      "hash": "0a98a6e1fb823135",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:45.638Z"
+    },
+    {
+      "siteId": "freebuff-desktop",
+      "url": "https://docs.freebuff.page/plans-and-allowances/",
+      "status": "ok",
+      "kind": "text",
+      "title": "Plans and allowances · Freebuff Docs",
+      "snippets": [
+        "One hour equals five freebucks, so 250 freebucks is 50 hours.",
+        "Free accounts on one device share the daily allowance.",
+        "Balance check Open Billing In the app, Settings → Billing; on the web, freebuff.com/?settings=billing .",
+        "Read both figures The daily allowance and the wallet are shown separately."
+      ],
+      "hash": "af4c7c93a424b27f",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:45.639Z"
+    },
+    {
+      "siteId": "freebuff-desktop",
+      "url": "https://freebuff.com/desktop",
+      "status": "ok",
+      "kind": "text",
+      "title": "Freebuff: One free AI for everything",
+      "snippets": [],
+      "hash": "baa591917c953f51",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.157Z"
+    },
+    {
+      "siteId": "freebuff-desktop",
+      "url": "https://github.com/CodebuffAI/freebuff/blob/main/common/src/constants/freebuff-countries.ts",
+      "status": "ok",
+      "kind": "text",
+      "title": "freebuff/common/src/constants/freebuff-countries.ts at main · CodebuffAI/freebuff · GitHub",
+      "snippets": [
+        "Everyone else gets the limited tier. */ export const FREE_MODE_ALLOWED_COUNTRIES = new Set ( [ ...",
+        "FREE_MODE_TIER_ONE_COUNTRIES , ...",
+        "FREE_MODE_TIER_TWO_COUNTRIES , ..."
+      ],
+      "hash": "1ce00b89f383e0df",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.157Z"
+    },
+    {
+      "siteId": "autohand-code",
+      "url": "https://docs.autohand.ai/getting-started/plans-and-pricing/usage-limits",
+      "status": "ok",
+      "kind": "text",
+      "title": "Usage Limits - Autohand Docs",
+      "snippets": [
+        "Credit allowances, requests per minute, and input/output token rate limits are separate controls.",
+        "Model context length is a model property, not a subscription allowance.",
+        "Weekly and monthly allowances reset at their displayed period boundary.",
+        "Free has a monthly credit cap; paid plans have weekly caps."
+      ],
+      "hash": "91bbf618a8f39600",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.158Z"
+    },
+    {
+      "siteId": "autohand-code",
+      "url": "https://docs.autohand.ai/getting-started/plans-and-pricing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Plans and Pricing - Autohand Docs",
+      "snippets": [
+        "Team and Enterprise allowances apply per member.",
+        "Free includes Fantail; paid plans add the models listed above.",
+        "Team admins add, invite and remove members from the admin console.",
+        "Team sandbox capacity is shared across the account, while model credit limits remain independent per member."
+      ],
+      "hash": "143279e1edd59b2b",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.158Z"
+    },
+    {
+      "siteId": "autohand-code",
+      "url": "https://docs.autohand.ai/working-with-autohand-code/code/desktop/installation",
+      "status": "ok",
+      "kind": "text",
+      "title": "Install Autohand Code Desktop - Autohand Docs",
+      "snippets": [
+        "Before you install A free Autohand account.",
+        "Desktop is free; the account connects Autohand Code, usage, and features such as Autohand Code Web handoff and cloud sandboxes.",
+        "Free course, self-paced, with a quiz and a certificate.",
+        "Start the free course Next Take the tour of the workspace."
+      ],
+      "hash": "1994454fa340ccb2",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.848Z"
+    },
+    {
+      "siteId": "zenflow-desktop",
+      "url": "https://zencoder.ai/pricing",
+      "status": "ok",
+      "kind": "text",
+      "title": "Pricing | Zencoder – The AI Coding Agent",
+      "snippets": [
+        "Multi-repository indexing Analytics dashboard SSO & audit logs 7-day Pro trial (5,000 credits) Trial includes Pro features only.",
+        "Priority support 7-day Pro trial (5,000 credits) Trial includes Pro features only.",
+        "All plans — including Free — support BYOK.",
+        "30,000 monthly credits Per-seat credits that refresh each month."
+      ],
+      "hash": "727388f6c9976d10",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.849Z"
+    },
+    {
+      "siteId": "zenflow-desktop",
+      "url": "https://zencoder.ai/legal/terms-of-service",
+      "status": "ok",
+      "kind": "text",
+      "title": "Zencoder Terms of Service",
+      "snippets": [
+        "Unless otherwise stated in the Services or Your Account Page, Trial entitlements and unused Trial usage do not carry over to a Free Account.",
+        "2.6 Trials We may offer Trials for evaluation or promotional purposes.",
+        "If You cancel before the Trial ends, We will not charge You the Subscription Fees for the post-Trial Subscription.",
+        "At the end of the Trial, Your Account may be downgraded to a Free Account or disabled, depending on availability and eligibility."
+      ],
+      "hash": "433983100cfd3073",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.849Z"
+    },
+    {
+      "siteId": "zenflow-desktop",
+      "url": "https://zencoder.ai/download",
+      "status": "ok",
+      "kind": "text",
+      "title": "Download | Zencoder – The AI Coding Agent",
+      "snippets": [],
+      "hash": "9ea5041224499d0c",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:46.850Z"
+    },
+    {
+      "siteId": "nami-work",
+      "url": "https://bbs.360.cn/thread-16185605-1-1.html",
+      "status": "ok",
+      "kind": "text",
+      "title": "纳米work会员体系调整公告（2026年9月）_360社区",
+      "snippets": [
+        "会员专属增购豆包： 会员可享专属增购价，按新兑换比例（1:20）购买算力豆，即买即用、余额不足时随时补给，买得越多越优惠。",
+        "与原捆绑套餐相比，同等价格下会员豆量更充足： (809.14 KB) 下载附件 360社区 2026-8-27 22:30 上传 新用户注册礼： 注册即送 100 豆（7 天有效）。",
+        "每次调用前后均可查看豆余额与消耗明细，接近额度时会提前提醒——是否继续、是否升级，决定权始终在您手里。",
+        "360与北交大强强联手，共筑网安人才 360粉丝团福利！"
+      ],
+      "hash": "99a37aca24a5f498",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:47.300Z"
+    },
+    {
+      "siteId": "nami-work",
+      "url": "https://bbs.360.cn/thread-16189058-1-1.html",
+      "status": "ok",
+      "kind": "text",
+      "title": "纳米Work超级助理免费用！这份算力包攻略请收好_360社区",
+      "snippets": [
+        "纳米Work超级助理免费用！",
+        "微信图片_2026-11-25_185000_557.png (415.18 KB) 下载附件 360社区 2026-11-25 18:54 上传 现在可以免费体验最新版超级助理。",
+        "平台免费发放「超级助理体验额度」，专门抵扣它替你干活时的算力消耗。",
+        "算力包有不同的类型，超级助理体验额度就是算力包的一种，由平台免费发放，可用于超级助理 对话和头像 相关的适用算力消耗，使用符合条件的功能时，系统会自动拿适用的算力包来抵扣。"
+      ],
+      "hash": "cf5ccda0b37e41fa",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:47.301Z"
+    },
+    {
+      "siteId": "nami-work",
+      "url": "https://baoku.360.cn/qbfl/600024178.html",
+      "status": "ok",
+      "kind": "text",
+      "title": "纳米Work官方下载_纳米Work免费下载_纳米Work2026最新版- 360软件宝库",
+      "snippets": [
+        "集成了免费网盘、云添加离线下载、万能播放器等实用功能，实现从下载到存储再到播放的一站式体验，让你的电脑少装几个播放器。"
+      ],
+      "hash": "c00ae72760ca0869",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:47.302Z"
+    },
+    {
+      "siteId": "coze-cn",
+      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "status": "ok",
+      "kind": "text",
+      "title": "扣子品牌即将升级为 TRAE 轻量版",
+      "snippets": [
+        "品牌升级期间，我们为您准备了以下专属福利，相关服务与规则说明如下： 一、登录积分限时翻倍 为了回馈新老用户，每日登录积分限时翻倍。",
+        "2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可领取 120 积分。",
+        "文档对您有帮助吗? 有帮助 无帮助 上一篇 积分 下一篇 扣子更名为 TRAE 轻量版及访问地址变更公告（企业版） 一、登录积分限时翻倍 二、会员套餐两端通用 三、全新的官网地址",
+        "二、会员套餐两端通用 为与 TRAE 体系的会员及积分标准保持一致，我们将同步进行以下调整： 套餐名称更新 。"
+      ],
+      "hash": "55606cf2980cbd57",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:47.302Z"
+    },
+    {
+      "siteId": "coze-cn",
+      "url": "https://docs.coze.cn/guides_coze_points_activity_rules",
+      "status": "ok",
+      "kind": "text",
+      "title": "扣子活动积分规则",
+      "snippets": [
+        "收到邀请的用户，访问扣子首页时会有页面弹窗提示“老用户专属限时升级福利”。",
+        "二、活动内容 1. 每日登录 1.1 参与对象 本活动适用于平台个人版用户（包含个人免费版、个人进阶版、个人高阶版、个人旗舰版），企业版用户不参与此活动，具体资格以活动页面展示为准。",
+        "2. 新用户首次注册奖励 2.1 参与对象 本活动适用于平台个人版用户（包含个人免费版、个人进阶版、个人高阶版、个人旗舰版），企业版用户不参与此活动，具体资格以活动页面展示为准。",
+        "3. 老用户升级专享 3.1 参与对象 本活动仅限 收到邀请的老用户 参与，且需为 生效中的个人进阶版、专业版用户 。"
+      ],
+      "hash": "8e05b9552d15a101",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:53.727Z"
+    },
+    {
+      "siteId": "coze-cn",
+      "url": "https://docs.coze.cn/what_is_coze",
+      "status": "ok",
+      "kind": "text",
+      "title": "了解扣子",
+      "snippets": [],
+      "hash": "13f03d49e00a98c2",
+      "changed": false,
+      "fetchedAt": "2026-12-09T22:24:53.728Z"
     }
   ]
 };
