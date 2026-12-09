@@ -118,7 +118,7 @@ globalThis.SITES = [
       "积分补充",
       "多模态"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://www.minimax.cn/",
       "https://platform.minimax.cn/docs/m-plan/intro",
@@ -191,8 +191,8 @@ globalThis.SITES = [
     "hue": 150,
     "tagline": "Agent + IDE 双模式，桌面 / 网页 / 移动三端联动",
     "url": "https://www.trae.cn/",
-    "freeTier": "中国版免费用户每月登录获 500 积分，当月有效。在桌面 IDE 点头像签到，每天可再领 100 积分，保留 31 天。",
-    "freeSource": "https://forum.trae.cn/t/topic/607925",
+    "freeTier": "中国版免费用户首次注册赠 1,500 积分。每月登录赠 500 积分，仅当月有效。点桌面端头像签到，每天可再领 100 积分。新人和签到积分分别保留 31 天。",
+    "freeSource": "https://docs.trae.cn/ide_plans-and-billing",
     "freeKind": "official",
     "pricing": "月付 Lite 49 元、Pro 99 元。会员使用指定 Seed 模型可享 2.5 折，适用模型见计费页。",
     "priceSource": "https://docs.trae.cn/ide_plans-and-billing",
@@ -200,19 +200,19 @@ globalThis.SITES = [
     "invite": {
       "code": "",
       "url": "https://www.trae.cn/events/code-fission/W4EEVTCR6YKT?utm_source=copy_link&utm_medium=code_fission",
-      "bonus": "新用户登录 TRAE 桌面端，双方各得 500 积分；邀满 3 人 / 5 人再加赠 500 积分，5 人封顶；邀满 2 人 / 4 人限时加赠肯德基汉堡券；限时加赠仅适用于活动期",
-      "programUrl": ""
+      "bonus": "好友经专属链接首次注册并登录桌面端，双方各得 500 积分，到账后 31 天有效。邀满 3、5 人各再得 500，邀请人累计上限 3,500。满 2、4 人各有一次先到先得的汉堡券。活动结束时间由官方另行通知。",
+      "programUrl": "https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-traecode"
     },
     "tags": [
       "免费档",
       "签到积分",
       "模型折扣"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://www.trae.cn/pricing",
-      "https://forum.trae.cn/t/topic/607925",
-      "https://docs.trae.cn/ide_plans-and-billing"
+      "https://docs.trae.cn/ide_plans-and-billing",
+      "https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-traecode"
     ],
     "review": {
       "rating": 4,
@@ -237,11 +237,11 @@ globalThis.SITES = [
     "hue": 265,
     "tagline": "自主开发 IDE：描述需求，Agent 交付可测试验证的版本",
     "url": "https://qoder.com.cn/",
-    "freeTier": "中国版新人有两周专业版试用和 300 Credits。试用期间每天 10:00 后在权益中心可再领 100 Credits，保留 30 天。11 月 19 日起，试用结束后的普通免费账号不再享受日领。",
+    "freeTier": "中国版新人有两周专业版试用和 300 Credits。自 11 月 19 日 10:00 起，每日 100 Credits 仅对试用期、个人付费订阅及会员卡用户开放。每日 10:00 后在头像 → 权益中心领取，每笔保留 30 天。",
     "freeSource": "https://docs.qoder.cn/zh/events/100credits",
     "freeKind": "official",
-    "pricing": "专业版订阅，档位见官方价格页（价格不含税）",
-    "priceSource": "https://qoder.com.cn/pricing",
+    "pricing": "12 月 8 日至 12 月 12 日 24:00（北京时间），新注册用户及个人付费老用户（含会员卡）可用 MiniMax M4 每日专属免费额度，自动生效。超出当日额度会消耗 Credits。",
+    "priceSource": "https://docs.qoder.cn/events/minimax-m4-discount",
     "priceKind": "official",
     "invite": {
       "code": "",
@@ -253,12 +253,13 @@ globalThis.SITES = [
       "两周试用",
       "Agentic IDE"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://qoder.com.cn/",
       "https://qoder.com.cn/pricing",
       "https://docs.qoder.cn/zh/events/100credits",
-      "https://www.aliyun.com/benefit/scene/qodercn"
+      "https://www.aliyun.com/benefit/scene/qodercn",
+      "https://docs.qoder.cn/events/minimax-m4-discount"
     ],
     "review": {
       "rating": 4,
@@ -292,19 +293,20 @@ globalThis.SITES = [
     "invite": {
       "code": "",
       "url": "https://xiaohuanxiong.com/events/refer?code=50920da0dcf240238906d20ce0a29b2c&utm_source=friend_invitation_action",
-      "bonus": "被邀请注册送额外永久积分",
-      "programUrl": "https://xiaohuanxiong.com/ecosystem#ambassador-plan"
+      "bonus": "受邀新人注册获新人礼包 3,000 积分，首次登录桌面端另得 3,000。注册起 7 日内累计有效使用 3 天可再得 1,000。邀请奖励到账后有效 1 年。",
+      "programUrl": "https://xiaohuanxiong.com/events/tasks"
     },
     "tags": [
       "免费版",
       "邀请活动",
       "办公分析"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://xiaohuanxiong.com/",
       "https://xiaohuanxiong.com/pricing",
-      "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html"
+      "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
+      "https://xiaohuanxiong.com/events/tasks"
     ],
     "review": {
       "rating": 5,
@@ -329,7 +331,7 @@ globalThis.SITES = [
     "hue": 280,
     "tagline": "讯飞出品、积分制的 AI 助手入口",
     "url": "https://loomy.xunfei.cn/",
-    "freeTier": "个人账号在首页右下角「每日积分签到」点「立即领取」。积分当日有效，数量看当天卡片。新手任务也可领积分。",
+    "freeTier": "下载页列有 5,000 体验积分。个人账号在首页右下角「每日积分签到」手动领取当天卡片显示的数额，签到积分当日有效。积分页另有新手任务。",
     "freeSource": "https://loomy.xunfei.cn/docs/user-guide/credits",
     "freeKind": "official",
     "pricing": "默认模型和部分在线服务消耗积分，个人用户可在积分中心按需购买。",
@@ -338,18 +340,19 @@ globalThis.SITES = [
     "invite": {
       "code": "M6GJWM",
       "url": "",
-      "bonus": "邀请码仅限一人使用。用完之后需要我手动更新。使用后额外获得5000永久积分。",
+      "bonus": "站长邀请码限一人使用，用过后需更换。官网当前列有 5,000 下载体验积分，邀请码能否另获 5,000 及其有效期请以客户端兑换结果为准。",
       "programUrl": ""
     },
     "tags": [
       "每日积分",
       "讯飞生态"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "note": "官网在部分网络下直连不稳定，打不开时请换网络或稍后重试。",
     "promoSources": [
       "https://loomy.xunfei.cn/",
-      "https://loomy.xunfei.cn/docs/user-guide/credits"
+      "https://loomy.xunfei.cn/docs/user-guide/credits",
+      "https://loomy.xunfei.cn/download"
     ],
     "review": {
       "rating": 5,
@@ -641,8 +644,8 @@ globalThis.SITES = [
     "hue": 140,
     "tagline": "AI Agent 办公新范式：把重复劳动交出去",
     "url": "https://www.workbuddy.cn/",
-    "freeTier": "国内个人体验版每月 500 积分。客户端左下角头像 → Buddy 加油站可手动领当期签到礼包，金额和截止日看活动页。",
-    "freeSource": "https://www.workbuddy.cn/docs/workbuddy/Pricing",
+    "freeTier": "国内个人体验版每月 500 积分，当期有效。头像 → Buddy 加油站出现「领取今日礼包」时，可按当期规则领取。12 月 10 日未查到面向所有免费账号固定日赠 100 分的官方规则。",
+    "freeSource": "https://www.workbuddy.cn/docs/workbuddy/Buddy-One/Credits",
     "freeKind": "official",
     "pricing": "国内个人版月付标准版 99 元、高级版 199 元、旗舰版 999 元。同一账号的 WorkBuddy 与 CodeBuddy 共享积分。",
     "priceSource": "https://www.workbuddy.cn/docs/workbuddy/Pricing",
@@ -650,18 +653,20 @@ globalThis.SITES = [
     "invite": {
       "code": "",
       "url": "https://www.workbuddy.cn/events/invite?inviteCode=esd9d5vpq9q1c881",
-      "bonus": "使用邀请码注册可获得2000永久积分",
-      "programUrl": "https://www.workbuddy.cn/"
+      "bonus": "受邀新人须通过专属邀请链接首次注册，并在 PC 客户端完成至少一次对话或任务，可得 2,000 积分，自到账起 1 个月有效。12 月活动页列至 12 月 31 日 23:59。",
+      "programUrl": "https://www.workbuddy.cn/events/invite/"
     },
     "tags": [
       "免费版",
       "邀请活动",
       "办公 Agent"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://www.workbuddy.cn/",
-      "https://www.workbuddy.cn/docs/workbuddy/Pricing"
+      "https://www.workbuddy.cn/docs/workbuddy/Pricing",
+      "https://www.workbuddy.cn/docs/workbuddy/Buddy-One/Credits",
+      "https://www.workbuddy.cn/events/invite/"
     ],
     "review": {
       "rating": 5,
@@ -745,7 +750,7 @@ globalThis.SITES = [
       "每日签到",
       "限时赠送"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l"
     ],
@@ -768,7 +773,7 @@ globalThis.SITES = [
     "hue": 201,
     "tagline": "把文档、表格和飞书里的工作资料交给桌面助手，按任务生成文档或演示稿。",
     "url": "https://www.doubao.com/work",
-    "freeTier": "登录最新版，在活动页每天签到一次。额度发放后有效 30 天，具体数额看当天任务页。豆包电脑版与工作版共享领取进度。",
+    "freeTier": "最新版电脑客户端内出现「免费用豆包」入口的个人账号可每日签到一次，每笔额度有效 30 天。奖励金额及开放日期以本人活动页为准，电脑版与工作版共享当天进度。",
     "freeSource": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/incentive-campaign-rules/f7f2c423-c770-44e7-9be4-bd67a28f074e.html",
     "freeKind": "official",
     "pricing": "免费账号也可领取和使用活动额度。",
@@ -784,7 +789,7 @@ globalThis.SITES = [
       "每日签到",
       "30 天有效"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/incentive-campaign-rules/f7f2c423-c770-44e7-9be4-bd67a28f074e.html"
     ],
@@ -807,10 +812,10 @@ globalThis.SITES = [
     "hue": 8,
     "tagline": "开源桌面助手，可处理本地文件、汇总网页资料，也能定时生成报告。",
     "url": "https://lobsterai.youdao.com/",
-    "freeTier": "登录后在账号菜单打开「每日积分礼」领取，当次积分数及有效期显示在领取结果中。",
-    "freeSource": "https://lobsterai.youdao.com/changelog",
+    "freeTier": "新人免费套餐含 300 试用积分，有效 14 天。「每日积分礼」曾见于 8 月的更新记录，12 月 10 日未查到仍普遍开放的规则。在本人账号菜单出现当期礼包时可按提示领取。",
+    "freeSource": "https://lobsterai-server.youdao.com/api/plans",
     "freeKind": "official",
-    "pricing": "免费版新用户有 300 试用积分，有效 14 天。",
+    "pricing": "免费新人套餐与付费会员的额度分别计算，领取记录可在账号内查看。",
     "priceSource": "https://lobsterai.youdao.com/portal",
     "priceKind": "official",
     "invite": {
@@ -820,13 +825,14 @@ globalThis.SITES = [
       "programUrl": ""
     },
     "tags": [
-      "每日领取",
-      "注册赠送"
+      "新人积分",
+      "桌面助手"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://lobsterai.youdao.com/changelog",
-      "https://lobsterai.youdao.com/portal"
+      "https://lobsterai.youdao.com/portal",
+      "https://lobsterai-server.youdao.com/api/plans"
     ],
     "review": {
       "rating": 0,
@@ -863,7 +869,7 @@ globalThis.SITES = [
       "注册赠送",
       "每日签到"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://quwork.cn/"
     ],
@@ -902,7 +908,7 @@ globalThis.SITES = [
       "每月赠送",
       "每日签到"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://code.phanthy.com/work/activities",
       "https://code.phanthy.com/work"
@@ -926,7 +932,7 @@ globalThis.SITES = [
     "hue": 255,
     "tagline": "用本地文档生成报告、演示文稿和表格",
     "url": "https://qwenwork.cn/",
-    "freeTier": "免费个人版首次进入送 300 积分，有效 3 个月，每月 1 日另送 100。自 11 月 1 日起，新注册及付费个人用户停发每日登录奖励。",
+    "freeTier": "个人免费版新用户首次进入送 300 积分，有效 3 个月。每月 1 日另发 100。11 月 1 日 18:00 起，新注册及付费个人用户停发旧每日登录奖，已订阅用户按官方过渡规则执行。网页任务中心可另领当期任务奖励。",
     "freeSource": "https://help.aliyun.com/zh/qwenwork/personal-benefits",
     "freeKind": "official",
     "pricing": "个人免费版 0 元。此前未激活桌面端、当前无付费会员的用户，完成新手任务可获 30 天个人基础版。",
@@ -942,11 +948,12 @@ globalThis.SITES = [
       "注册赠送",
       "每月赠送"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://help.aliyun.com/zh/qwenwork/personal-benefits",
       "https://qwenwork.cn/pricing",
-      "https://docs.qwenwork.cn/activity/desktop-activation-benefit"
+      "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+      "https://docs.qwenwork.cn/web/task-center"
     ],
     "review": {
       "rating": 0,
@@ -983,7 +990,7 @@ globalThis.SITES = [
       "注册赠送",
       "每日登录"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://activity.huaweicloud.com/officeace.html",
       "https://www.huaweicloud.com/product/officeace.html"
@@ -1007,7 +1014,7 @@ globalThis.SITES = [
     "hue": 354,
     "tagline": "桌面编程助手，可按项目需求修改代码和执行开发任务",
     "url": "https://codearts.huaweicloud.com/",
-    "freeTier": "使用积分计费的个人体验版，每天从头像里的「活动福利」领取 50 积分，当日有效。活动截至 2026 年 12 月 31 日 23:59（北京时间）。",
+    "freeTier": "个人体验版采用积分计费时，可从头像 → 活动福利每日领取 50 积分，当天有效。签到活动至 2026 年 12 月 31 日 23:59:59（北京时间）。",
     "freeSource": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
     "freeKind": "official",
     "pricing": "首次开通个人体验版免费。2026 年 12 月 31 日 00:00（北京时间）前符合条件的新注册用户另获 300 积分，30 天有效。",
@@ -1023,7 +1030,7 @@ globalThis.SITES = [
       "每日签到",
       "注册赠送"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
       "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html"
@@ -1063,7 +1070,7 @@ globalThis.SITES = [
       "新用户试用",
       "编程 Agent"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://zcode.z.ai/cn/docs/configuration",
       "https://zcode.z.ai/cn/changelog"
@@ -1076,7 +1083,8 @@ globalThis.SITES = [
       "scene": "",
       "body": "",
       "updatedAt": ""
-    }
+    },
+    "note": "12 月首个周末的 1 亿 GLM-5.4 Tokens 已于 12 月 7 日 09:00（北京时间）失效。10 月公布的 3 亿 Flash 夜间活动，12 月 10 日能否领取待客户端确认。"
   },
   {
     "id": "autoclaw",
@@ -1087,10 +1095,10 @@ globalThis.SITES = [
     "hue": 205,
     "tagline": "调用文件、浏览器和本地工具，完成调研、设计和编码任务",
     "url": "https://autoclaw.zhipuai.cn/",
-    "freeTier": "官网列有新用户注册领取 2 亿 Tokens 的福利，基础版另有每日免费积分，额度看账号页面。",
+    "freeTier": "官网仍列新用户注册领 2 亿 Tokens。11 月两轮周末赠送的各 1 亿 Tokens 已分别于 11 月 22 日、29 日 23:59 到期。每日免费积分以本人客户端当前明细为准，公开页未给出统一当日数额。",
     "freeSource": "https://autoclaw.zhipuai.cn/",
     "freeKind": "official",
-    "pricing": "升级至 2.2.0 或以上版本并登录，升级礼自动发放 5,000 积分，到账后 7 天有效。",
+    "pricing": "11 月公告曾为旧版用户升级 2.2.0 提供 5,000 积分，到账后保留 7 天。未查到该升级礼在 12 月继续向新安装用户发放的说明。",
     "priceSource": "https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration/",
     "priceKind": "official",
     "invite": {
@@ -1101,13 +1109,13 @@ globalThis.SITES = [
     },
     "tags": [
       "注册赠送",
-      "升级奖励"
+      "桌面助手"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://autoclaw.zhipuai.cn/",
-      "https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration/",
-      "https://autoclaw.zhipuai.cn/download/"
+      "https://autoclaw.zhipuai.cn/download/",
+      "https://autoclaw.z.ai/cn/blog/"
     ],
     "review": {
       "rating": 0,
@@ -1144,7 +1152,7 @@ globalThis.SITES = [
       "新人福利",
       "任务奖励"
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "promoSources": [
       "https://chat.stepfun.com/newcomers"
     ],
@@ -1157,5 +1165,287 @@ globalThis.SITES = [
       "body": "",
       "updatedAt": ""
     }
+  },
+  {
+    "id": "joyclaw",
+    "name": "京东 JoyClaw",
+    "vendor": "京东云",
+    "category": "work",
+    "monogram": "JC",
+    "hue": 7,
+    "tagline": "桌面助手可在本机或云端执行任务，也可通过微信、飞书等应用接收指令。",
+    "url": "https://joyclaw.jdcloud.com/",
+    "freeTier": "官网限时每日赠送 10,000 积分。使用京东账号登录后，可在客户端查看当日资格及发放记录。官网未列统一结束日期。",
+    "freeSource": "https://joyclaw.jdcloud.com/",
+    "freeKind": "official",
+    "pricing": "个人用户可体验每日赠送的资源额度。",
+    "priceSource": "https://joyclaw.jdcloud.com/llms.txt",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日赠送",
+      "限时活动"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://joyclaw.jdcloud.com/"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "wps-lingxi",
+    "name": "WPS 灵犀",
+    "vendor": "金山办公",
+    "category": "work",
+    "monogram": "灵犀",
+    "hue": 215,
+    "tagline": "在 Windows 桌面生成可编辑的 Word、Excel 和 PPT 文件",
+    "url": "https://lingxi.wps.cn/official/download",
+    "freeTier": "用 WPS 账号登录免费体验版，每月可领 800 智点。定价页显示「立即领取」时按提示验证，显示「已发放」时可直接查看余额。到期时间见账户智点明细。任务中心每日签到得 100 智点，连续签到第 7 天起为 200 智点/天。",
+    "freeSource": "https://lingxi.wps.cn/official/docs",
+    "freeKind": "official",
+    "pricing": "体验版 0 元，普通 WPS 账号即可使用。标准版连续包月 48 元，含每月 5,000 智点。另有 2,000 智点体验礼包，仅限 WPS 大会员且账户中显示领取入口。",
+    "priceSource": "https://lingxi.kdocs.cn/cashier",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每月赠送",
+      "每日签到",
+      "桌面办公"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://lingxi.wps.cn/official/docs",
+      "https://lingxi.kdocs.cn/cashier",
+      "https://lingxi.wps.cn/official/download"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "astudio",
+    "name": "讯飞 AStudio",
+    "vendor": "科大讯飞",
+    "category": "work",
+    "monogram": "AS",
+    "hue": 217,
+    "tagline": "用桌面项目处理代码、分析数据，并预览生成的文件和网页",
+    "url": "https://agent.xfyun.cn/overview/",
+    "freeTier": "新人下载并登录 Windows 或 macOS 客户端可领 1,000 积分，3 个月有效。体验版每日登录可领 100 积分，每笔 31 天内有效。",
+    "freeSource": "https://agent.xfyun.cn/studio-guide/pricing",
+    "freeKind": "official",
+    "pricing": "个人体验版限时免费，官方尚未公布活动结束日期。",
+    "priceSource": "https://agent.xfyun.cn/studio-price/",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日登录",
+      "注册赠送"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://agent.xfyun.cn/studio-guide/pricing",
+      "https://agent.xfyun.cn/studio-guide/quickstart"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "deepai-code",
+    "name": "DeepAI Code",
+    "vendor": "DeepAI",
+    "category": "work",
+    "monogram": "DA",
+    "hue": 205,
+    "tagline": "桌面编程助手，可读取项目文件、修改代码并执行命令",
+    "url": "https://deepai.org/chat/ai-code",
+    "freeTier": "免费账户每天最高可获 250 Theos，供进阶模型按用量扣减。上次发放后满 24 小时刷新，剩余额度不结转。",
+    "freeSource": "https://deepai.org/chat/ai-code",
+    "freeKind": "official",
+    "pricing": "免费档无需绑卡，另有 11 款模型可在桌面端使用且不扣 Theos。",
+    "priceSource": "https://deepai.org/chat/ai-code",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "每日刷新",
+      "编程 Agent"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://deepai.org/chat/ai-code",
+      "https://deep.ai/pricing"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "id": "today-ai",
+    "name": "Today AI 中国版",
+    "vendor": "汇翮（上海）智能科技",
+    "category": "work",
+    "monogram": "今",
+    "hue": 161,
+    "tagline": "个人 AI 助理，可整理邮件、安排日程并持续执行任务",
+    "url": "https://todayai.cn/",
+    "freeTier": "中国版新用户注册可一次领取 3 亿 Tokens，并获 3 个月 Pro 权益。官网未单列这笔 Tokens 的有效期。",
+    "freeSource": "https://todayai.cn/downloads",
+    "freeKind": "official",
+    "pricing": "基础版永久免费。中国大陆地区服务面向年满 18 周岁的用户。",
+    "priceSource": "https://todayai.cn/",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "tags": [
+      "新人福利",
+      "个人助手"
+    ],
+    "checkedAt": "2026-12-10",
+    "promoSources": [
+      "https://todayai.cn/downloads",
+      "https://todayai.cn/",
+      "https://todayai.cn/terms?language=zh"
+    ],
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    }
+  },
+  {
+    "category": "work",
+    "freeKind": "official",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "checkedAt": "2026-12-10",
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    },
+    "id": "perch-ai",
+    "name": "Perch AI",
+    "vendor": "Perch AI",
+    "monogram": "P",
+    "hue": 147,
+    "tagline": "桌面端可调用托管模型处理文件、写作和检索",
+    "url": "https://www.perchai.app/desktop",
+    "freeTier": "免费 Starter 每月最高 20,000 PT，可用于 Perch 托管模型。桌面、网页和 CLI 共用同一账号额度，在 Settings → Usage 查看当月可用量。",
+    "freeSource": "https://www.perchai.app/docs/plans/starter",
+    "pricing": "Starter 免费，无需绑定银行卡。",
+    "priceSource": "https://www.perchai.app/docs/plans/starter",
+    "tags": [
+      "每月额度",
+      "桌面助手"
+    ],
+    "promoSources": [
+      "https://www.perchai.app/docs/plans/starter",
+      "https://www.perchai.app/docs/using-perch/desktop"
+    ]
+  },
+  {
+    "category": "work",
+    "freeKind": "official",
+    "priceKind": "official",
+    "invite": {
+      "code": "",
+      "url": "",
+      "bonus": "",
+      "programUrl": ""
+    },
+    "checkedAt": "2026-12-10",
+    "review": {
+      "rating": 0,
+      "verdict": "",
+      "pros": [],
+      "cons": [],
+      "scene": "",
+      "body": "",
+      "updatedAt": ""
+    },
+    "id": "teleagent",
+    "name": "中国电信 TeleAgent",
+    "vendor": "中国电信",
+    "monogram": "星",
+    "hue": 214,
+    "tagline": "在桌面运行文档、数据分析和自动化任务",
+    "url": "https://www.teleai.com.cn/product/teleagent",
+    "freeTier": "受邀新人可获 3,000 积分。须在首次登录前通过好友的邀请链接或海报注册绑定，7 日内登录桌面端，并在登录当天成功完成至少 1 项任务。奖励 24 小时内到账，有效 1 个月，本期至 2027 年 2 月 28 日。",
+    "freeSource": "https://www.teleai.com.cn/doc/pzIdXanXCh5cPdY2xf3u/RODMM4LY5BRbo1gVrgHB",
+    "pricing": "个人体验版免费，权益中心的「积分福利社」列出本人可参加的活动。",
+    "priceSource": "https://ta.teleai.com.cn/pricing",
+    "tags": [
+      "受邀新人",
+      "任务奖励"
+    ],
+    "promoSources": [
+      "https://www.teleai.com.cn/doc/pzIdXanXCh5cPdY2xf3u/RODMM4LY5BRbo1gVrgHB",
+      "https://ta.teleai.com.cn/pricing"
+    ]
   }
 ];
