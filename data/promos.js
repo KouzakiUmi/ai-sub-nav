@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2026-12-19T01:09:11.028Z · run actions-50423099288
+// 生成时间 2026-12-20T00:41:53.675Z · run actions-50560627299
 globalThis.PROMOS = {
-  "generatedAt": "2026-12-19T01:09:11.028Z",
-  "run": "actions-50423099288",
+  "generatedAt": "2026-12-20T00:41:53.675Z",
+  "run": "actions-50560627299",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:20.112Z"
+      "fetchedAt": "2026-12-20T00:41:11.882Z"
     },
     {
       "siteId": "glm",
@@ -27,9 +27,9 @@ globalThis.PROMOS = {
         "订阅套餐后，在上述工具中调用 GLM 模型，按接入指南配置即可使用套餐额度。",
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
-      "hash": "a3432e79c49d2bbc",
+      "hash": "af8d2620bee3dc92",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:20.168Z"
+      "fetchedAt": "2026-12-20T00:41:11.923Z"
     },
     {
       "siteId": "kimi",
@@ -40,7 +40,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f21c70aeb7fcb92a",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:20.170Z"
+      "fetchedAt": "2026-12-20T00:41:11.924Z"
     },
     {
       "siteId": "kimi",
@@ -53,9 +53,9 @@ globalThis.PROMOS = {
         "邀请人记录为 key 持有者。",
         "响应中的被邀请人联系方式已脱敏，与列表端点口径一致。"
       ],
-      "hash": "ac82c2cb7375af9a",
+      "hash": "bec6f9d599815e49",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:20.171Z"
+      "fetchedAt": "2026-12-20T00:41:11.925Z"
     },
     {
       "siteId": "kimi",
@@ -70,8 +70,8 @@ globalThis.PROMOS = {
         "新老套餐均受月度共享额度池限制。"
       ],
       "hash": "7c02184f54ccce11",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:22.781Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:13.983Z"
     },
     {
       "siteId": "minimax",
@@ -82,7 +82,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e0c529b39adb0f0d",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:22.782Z"
+      "fetchedAt": "2026-12-20T00:41:13.984Z"
     },
     {
       "siteId": "minimax",
@@ -95,9 +95,9 @@ globalThis.PROMOS = {
         "其他模型同时消耗 5 小时额度和周额度。",
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同。"
       ],
-      "hash": "bfb7402bb1c34144",
+      "hash": "fff4fa461558effa",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:22.783Z"
+      "fetchedAt": "2026-12-20T00:41:13.985Z"
     },
     {
       "siteId": "minimax",
@@ -108,9 +108,9 @@ globalThis.PROMOS = {
       "snippets": [
         "In usage settings, you can check your current subscription plan, credit balance, quota usage, and invoice or billing entries."
       ],
-      "hash": "86967aca7e0695ab",
+      "hash": "4cc3909eef4cba91",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:22.784Z"
+      "fetchedAt": "2026-12-20T00:41:13.985Z"
     },
     {
       "siteId": "mimo",
@@ -121,7 +121,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:24.968Z"
+      "fetchedAt": "2026-12-20T00:41:15.986Z"
     },
     {
       "siteId": "mimo",
@@ -137,7 +137,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e0f50e62fd84d067",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:24.970Z"
+      "fetchedAt": "2026-12-20T00:41:15.987Z"
     },
     {
       "siteId": "trae",
@@ -148,7 +148,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:24.971Z",
+      "fetchedAt": "2026-12-20T00:41:15.988Z",
       "error": "HTTP 403"
     },
     {
@@ -165,7 +165,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e8e37f54c245f194",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:24.972Z"
+      "fetchedAt": "2026-12-20T00:41:15.989Z"
     },
     {
       "siteId": "trae",
@@ -180,8 +180,8 @@ globalThis.PROMOS = {
         "发放时间 ：邀请成功（被邀请人完成注册并登录 TRAE）后： 积分实时发放至双方账户，可在【用量管理-奖励积分-邀请奖励】中查看；"
       ],
       "hash": "bfabb256da2fc014",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:27.056Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:17.622Z"
     },
     {
       "siteId": "qoder",
@@ -197,7 +197,7 @@ globalThis.PROMOS = {
       ],
       "hash": "346fb52f4ccc8cfb",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:27.057Z"
+      "fetchedAt": "2026-12-20T00:41:17.622Z"
     },
     {
       "siteId": "qoder",
@@ -208,7 +208,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:27.058Z"
+      "fetchedAt": "2026-12-20T00:41:17.623Z"
     },
     {
       "siteId": "qoder",
@@ -224,7 +224,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d3513dc279da2319",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:27.060Z"
+      "fetchedAt": "2026-12-20T00:41:17.624Z"
     },
     {
       "siteId": "qoder",
@@ -240,7 +240,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ef67e1953610ad2e",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:28.975Z"
+      "fetchedAt": "2026-12-20T00:41:19.441Z"
     },
     {
       "siteId": "qoder",
@@ -256,7 +256,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b5f6a2b2628bd4e8",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:28.977Z"
+      "fetchedAt": "2026-12-20T00:41:19.442Z"
     },
     {
       "siteId": "raccoon",
@@ -272,7 +272,7 @@ globalThis.PROMOS = {
       ],
       "hash": "6c93b71d003a7a83",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:28.978Z"
+      "fetchedAt": "2026-12-20T00:41:19.442Z"
     },
     {
       "siteId": "raccoon",
@@ -287,7 +287,7 @@ globalThis.PROMOS = {
       ],
       "hash": "82ef7df03e477847",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:28.979Z"
+      "fetchedAt": "2026-12-20T00:41:19.443Z"
     },
     {
       "siteId": "raccoon",
@@ -298,7 +298,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "2794435ae944a50c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:30.802Z"
+      "fetchedAt": "2026-12-20T00:41:21.057Z"
     },
     {
       "siteId": "raccoon",
@@ -314,7 +314,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0769a2b57c0f685b",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:30.803Z"
+      "fetchedAt": "2026-12-20T00:41:21.058Z"
     },
     {
       "siteId": "loomy",
@@ -325,7 +325,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "bc90f8cb37df2627",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:30.804Z"
+      "fetchedAt": "2026-12-20T00:41:21.058Z"
     },
     {
       "siteId": "loomy",
@@ -341,7 +341,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0bb31fa532b80ed6",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:30.805Z"
+      "fetchedAt": "2026-12-20T00:41:21.059Z"
     },
     {
       "siteId": "loomy",
@@ -354,7 +354,7 @@ globalThis.PROMOS = {
       ],
       "hash": "302b0561ef1c2c33",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:32.546Z"
+      "fetchedAt": "2026-12-20T00:41:22.638Z"
     },
     {
       "siteId": "opencode",
@@ -366,9 +366,9 @@ globalThis.PROMOS = {
         "Learn more Google AI Ultra plan in OpenCode The open source coding agent Start with free models or bring any of 200+ providers.",
         "Free models 03 Add more models Bring your own subscription, or use OpenCode Go's curated models from $10/month."
       ],
-      "hash": "15aaffd9639cd1f8",
+      "hash": "9d1dabf55efb0184",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:32.547Z"
+      "fetchedAt": "2026-12-20T00:41:22.638Z"
     },
     {
       "siteId": "opencode",
@@ -382,9 +382,9 @@ globalThis.PROMOS = {
         "Muse Ember 1.1 Free is free on OpenCode for a limited time.",
         "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time."
       ],
-      "hash": "2d2e082b251c73f9",
+      "hash": "668af8da1b2e84c9",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:32.548Z"
+      "fetchedAt": "2026-12-20T00:41:22.639Z"
     },
     {
       "siteId": "commandcode",
@@ -399,8 +399,8 @@ globalThis.PROMOS = {
         "GOAT $10 /mo with up to $100 credits ~50 models // best coding agent for open models. best coding agent for open models."
       ],
       "hash": "f4ff0d9d06da8649",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:32.549Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:22.640Z"
     },
     {
       "siteId": "devin",
@@ -411,7 +411,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5eae3e14035969ec",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:33.734Z"
+      "fetchedAt": "2026-12-20T00:41:23.249Z"
     },
     {
       "siteId": "devin",
@@ -425,7 +425,7 @@ globalThis.PROMOS = {
       ],
       "hash": "906d6a7ecc350861",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:33.736Z"
+      "fetchedAt": "2026-12-20T00:41:23.250Z"
     },
     {
       "siteId": "copilot",
@@ -441,7 +441,7 @@ globalThis.PROMOS = {
       ],
       "hash": "380338a3b77be658",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:33.737Z"
+      "fetchedAt": "2026-12-20T00:41:23.251Z"
     },
     {
       "siteId": "copilot",
@@ -456,8 +456,8 @@ globalThis.PROMOS = {
         "What happens when I hit my usage limit? When you've used your monthly allowance, you have a few options: Wait for your next cycle."
       ],
       "hash": "5146794b9583ec66",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:33.737Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:23.251Z"
     },
     {
       "siteId": "sensenova",
@@ -471,7 +471,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ad7436d9ae8e7eca",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:34.655Z"
+      "fetchedAt": "2026-12-20T00:41:24.114Z"
     },
     {
       "siteId": "gemini",
@@ -485,9 +485,9 @@ globalThis.PROMOS = {
         "Not available for Pro. &lt;/th&gt; &lt;th&gt; Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite).",
         "$0.15 starting January 1, 2027."
       ],
-      "hash": "30e43362356a475a",
+      "hash": "85fcb39b9a0ed9d6",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:08:34.657Z"
+      "fetchedAt": "2026-12-20T00:41:24.115Z"
     },
     {
       "siteId": "workbuddy",
@@ -498,7 +498,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:34.657Z"
+      "fetchedAt": "2026-12-20T00:41:24.116Z"
     },
     {
       "siteId": "workbuddy",
@@ -514,7 +514,7 @@ globalThis.PROMOS = {
       ],
       "hash": "8df7394a43a5dacf",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:34.658Z"
+      "fetchedAt": "2026-12-20T00:41:24.116Z"
     },
     {
       "siteId": "workbuddy",
@@ -530,7 +530,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f7b068e3fcb2d055",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:37.051Z"
+      "fetchedAt": "2026-12-20T00:41:25.461Z"
     },
     {
       "siteId": "workbuddy",
@@ -541,7 +541,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:37.052Z"
+      "fetchedAt": "2026-12-20T00:41:25.462Z"
     },
     {
       "siteId": "opendesign",
@@ -572,9 +572,9 @@ globalThis.PROMOS = {
         "4月中旬之前注册的 DuMate 早期用户属于公测期（Beta）用户，期间享受了公测阶段的专属积分优惠方案，作为对早期参与和支持客户的回馈。",
         "两个档位的首月优惠资格互相独立判定，各账号每个档位仅限首次开通时享受一次。"
       ],
-      "hash": "0534dbf9e882d106",
-      "changed": false,
-      "fetchedAt": "2026-12-19T01:08:37.053Z"
+      "hash": "3df5023266bc6145",
+      "changed": true,
+      "fetchedAt": "2026-12-20T00:41:25.462Z"
     },
     {
       "siteId": "doubao-work",
@@ -590,7 +590,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aa0cb7a5e5cc4067",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:39.532Z"
+      "fetchedAt": "2026-12-20T00:41:27.191Z"
     },
     {
       "siteId": "lobsterai",
@@ -604,7 +604,7 @@ globalThis.PROMOS = {
       ],
       "hash": "3fbe0ccf8fb8c924",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:39.533Z"
+      "fetchedAt": "2026-12-20T00:41:27.192Z"
     },
     {
       "siteId": "lobsterai",
@@ -615,7 +615,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5b74c9a51196be81",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:39.534Z"
+      "fetchedAt": "2026-12-20T00:41:27.192Z"
     },
     {
       "siteId": "lobsterai",
@@ -626,7 +626,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:39.535Z",
+      "fetchedAt": "2026-12-20T00:41:27.193Z",
       "error": "HTTP 406"
     },
     {
@@ -638,7 +638,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "26f6416e7d59f784",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:41.577Z"
+      "fetchedAt": "2026-12-20T00:41:28.899Z"
     },
     {
       "siteId": "phanthywork",
@@ -651,7 +651,7 @@ globalThis.PROMOS = {
       ],
       "hash": "54c1c1e78d2be145",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:41.578Z"
+      "fetchedAt": "2026-12-20T00:41:28.901Z"
     },
     {
       "siteId": "phanthywork",
@@ -667,20 +667,20 @@ globalThis.PROMOS = {
       ],
       "hash": "4d93a81b8a2b700d",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:41.578Z"
+      "fetchedAt": "2026-12-20T00:41:28.901Z"
     },
     {
       "siteId": "qwenwork",
       "url": "https://help.aliyun.com/zh/qwenwork/personal-benefits",
       "status": "ok",
       "kind": "text",
-      "title": "个人版权益-千问办公(QwenWork)-阿里云帮助中心",
+      "title": "QwenWork个人版套餐权益-千问办公(QwenWork)-阿里云帮助中心",
       "snippets": [
         "活动期间，个人订阅会员用户使用标准模式，一线模型不限量免费畅用。"
       ],
-      "hash": "4284130a16dbd918",
-      "changed": false,
-      "fetchedAt": "2026-12-19T01:08:41.579Z"
+      "hash": "1b8d893edfc11c6d",
+      "changed": true,
+      "fetchedAt": "2026-12-20T00:41:28.902Z"
     },
     {
       "siteId": "qwenwork",
@@ -696,7 +696,7 @@ globalThis.PROMOS = {
       ],
       "hash": "c8c467784ed4c329",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:44.148Z"
+      "fetchedAt": "2026-12-20T00:41:31.667Z"
     },
     {
       "siteId": "qwenwork",
@@ -712,7 +712,7 @@ globalThis.PROMOS = {
       ],
       "hash": "70868253ef20b344",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:44.150Z"
+      "fetchedAt": "2026-12-20T00:41:31.668Z"
     },
     {
       "siteId": "qwenwork",
@@ -728,7 +728,7 @@ globalThis.PROMOS = {
       ],
       "hash": "23d6f5b7f5006f32",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:44.150Z"
+      "fetchedAt": "2026-12-20T00:41:31.669Z"
     },
     {
       "siteId": "officeace",
@@ -743,8 +743,8 @@ globalThis.PROMOS = {
         "免费体验 「日常礼」每日登录 赢150积分/天 「日常礼」每日登录 赢150积分/天 登录并使用 果办OfficeAce 客户端或微信小程序 每日积分根据套餐版本有所区别，最高解锁 150积分/天 奖励！"
       ],
       "hash": "5e6816d71b1a54ff",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:44.151Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:31.669Z"
     },
     {
       "siteId": "officeace",
@@ -760,7 +760,7 @@ globalThis.PROMOS = {
       ],
       "hash": "93e7966c89f597af",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:45.251Z"
+      "fetchedAt": "2026-12-20T00:41:32.760Z"
     },
     {
       "siteId": "codearts",
@@ -776,7 +776,7 @@ globalThis.PROMOS = {
       ],
       "hash": "898c7bef63012afa",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:45.252Z"
+      "fetchedAt": "2026-12-20T00:41:32.761Z"
     },
     {
       "siteId": "codearts",
@@ -792,7 +792,7 @@ globalThis.PROMOS = {
       ],
       "hash": "8a969da4ad9528a6",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:45.253Z"
+      "fetchedAt": "2026-12-20T00:41:32.762Z"
     },
     {
       "siteId": "zcode",
@@ -808,7 +808,7 @@ globalThis.PROMOS = {
       ],
       "hash": "770a72b295bc3dce",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:45.254Z"
+      "fetchedAt": "2026-12-20T00:41:32.762Z"
     },
     {
       "siteId": "zcode",
@@ -821,7 +821,7 @@ globalThis.PROMOS = {
       ],
       "hash": "fd9e9897a3ad89ea",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:47.009Z"
+      "fetchedAt": "2026-12-20T00:41:34.741Z"
     },
     {
       "siteId": "autoclaw",
@@ -832,7 +832,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "c423965e1f66fee5",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:47.010Z"
+      "fetchedAt": "2026-12-20T00:41:34.741Z"
     },
     {
       "siteId": "autoclaw",
@@ -845,7 +845,7 @@ globalThis.PROMOS = {
       ],
       "hash": "50e88d2b6a98c8ce",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:47.011Z"
+      "fetchedAt": "2026-12-20T00:41:34.742Z"
     },
     {
       "siteId": "autoclaw",
@@ -857,8 +857,8 @@ globalThis.PROMOS = {
         "三、GLM Coding Plan V2、V3 及团队版用户在 AutoClaw 中使用 GLM-5.4，可享 1.5 倍额度。"
       ],
       "hash": "cca4458eb9e4e445",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:47.011Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:34.742Z"
     },
     {
       "siteId": "stepfun",
@@ -869,7 +869,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f061a32890b1ca30",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:50.215Z"
+      "fetchedAt": "2026-12-20T00:41:36.898Z"
     },
     {
       "siteId": "joyclaw",
@@ -880,7 +880,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "3e545c5140fb1c9e",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:50.216Z"
+      "fetchedAt": "2026-12-20T00:41:36.899Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -896,7 +896,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d3dd4f1f5f5a37ff",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:50.217Z"
+      "fetchedAt": "2026-12-20T00:41:36.899Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -907,7 +907,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "28bb20f80dad441c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:50.218Z"
+      "fetchedAt": "2026-12-20T00:41:36.900Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -922,7 +922,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0d4179e2fe5a8f48",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:52.631Z"
+      "fetchedAt": "2026-12-20T00:41:39.272Z"
     },
     {
       "siteId": "astudio",
@@ -937,8 +937,8 @@ globalThis.PROMOS = {
         "查看积分余额 ​ 通用积分 ：可用于各类模型的付费调用，也可用于支付收费插件、工具和技能的调用费用。"
       ],
       "hash": "49c4ff22716c7002",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:52.632Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:39.272Z"
     },
     {
       "siteId": "astudio",
@@ -953,8 +953,8 @@ globalThis.PROMOS = {
         "积分有效期达 3 个月。"
       ],
       "hash": "d6168d0d2cfeee8f",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:52.633Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:39.273Z"
     },
     {
       "siteId": "deepai-code",
@@ -969,8 +969,8 @@ globalThis.PROMOS = {
         "Up to 265 Theos a day with Pro, 15 more than free."
       ],
       "hash": "f02233d496b8ea6e",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:52.634Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:39.273Z"
     },
     {
       "siteId": "deepai-code",
@@ -985,8 +985,8 @@ globalThis.PROMOS = {
         "The included usage you have already used this cycle counts toward your new allowance."
       ],
       "hash": "ff6ea6330053ec10",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:53.958Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:40.534Z"
     },
     {
       "siteId": "today-ai",
@@ -997,9 +997,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Today AI 下载国际版 登录 新用户注册即领 3亿 Tokens 畅享 3 个月 Pro 权益，基础版永久免费 新用户注册即领 3亿 Tokens，畅享 3 个月 Pro 权益，基础版永久免费使用。"
       ],
-      "hash": "fd50b4d962815cc2",
-      "changed": false,
-      "fetchedAt": "2026-12-19T01:08:53.959Z"
+      "hash": "5f094b9422717c5c",
+      "changed": true,
+      "fetchedAt": "2026-12-20T00:41:40.535Z"
     },
     {
       "siteId": "today-ai",
@@ -1010,9 +1010,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Today AI 记忆 主动性 能力 用户故事 登录 下载 下载 新用户注册即领 3亿 Tokens 畅享 3 个月 Pro 权益，基础版永久免费 新用户注册即领 3亿 Tokens，畅享 3 个月 Pro 权益，基础版永久免费使用。"
       ],
-      "hash": "2692dfef426c65e4",
-      "changed": false,
-      "fetchedAt": "2026-12-19T01:08:53.960Z"
+      "hash": "1c1f658cefc7c84b",
+      "changed": true,
+      "fetchedAt": "2026-12-20T00:41:40.536Z"
     },
     {
       "siteId": "today-ai",
@@ -1026,7 +1026,7 @@ globalThis.PROMOS = {
       ],
       "hash": "60a7b1ffbc4b776e",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:53.961Z"
+      "fetchedAt": "2026-12-20T00:41:40.536Z"
     },
     {
       "siteId": "perch-ai",
@@ -1042,7 +1042,7 @@ globalThis.PROMOS = {
       ],
       "hash": "874eee7b98f6108c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:56.847Z"
+      "fetchedAt": "2026-12-20T00:41:42.668Z"
     },
     {
       "siteId": "perch-ai",
@@ -1055,7 +1055,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0cae53c082513b41",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:08:56.849Z"
+      "fetchedAt": "2026-12-20T00:41:42.669Z"
     },
     {
       "siteId": "teleagent",
@@ -1070,8 +1070,8 @@ globalThis.PROMOS = {
         "二期仅支持通过专属邀请链接、邀请海报成为被邀请人，您点击链接或扫描分享海报上的二维码即可进入活动页面，点击“注册并绑定邀请码”按钮完成注册并自动绑定邀请码，成为被邀请人；"
       ],
       "hash": "35a9dfcc8b316886",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:56.849Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:42.670Z"
     },
     {
       "siteId": "teleagent",
@@ -1086,8 +1086,8 @@ globalThis.PROMOS = {
         "如当前想继续使用，有两种即时积分补充方式，一是订购积分加油包，二是通过升级套餐档位。"
       ],
       "hash": "c099f11bc1bcc6ba",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:08:56.850Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:42.670Z"
     },
     {
       "siteId": "kiro",
@@ -1102,8 +1102,8 @@ globalThis.PROMOS = {
         "The Free Tier includes access to open weight models, Claude Sonnet 4.5, and Claude Haiku 4.5, with limits."
       ],
       "hash": "3070a3ecf9f9e018",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:00.707Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:45.719Z"
     },
     {
       "siteId": "manus-desktop",
@@ -1117,9 +1117,9 @@ globalThis.PROMOS = {
         "Does the Desktop App Consume Credits Automatically? No.",
         "The Manus Desktop App does not consume credits simply by being open or running in the background on your computer."
       ],
-      "hash": "7e22ed07b25f9172",
+      "hash": "7bfa9d5c0caafb1a",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:00.709Z"
+      "fetchedAt": "2026-12-20T00:41:45.720Z"
     },
     {
       "siteId": "manus-desktop",
@@ -1133,9 +1133,9 @@ globalThis.PROMOS = {
         "If your daily free credits still haven’t refreshed after checking the information above, please contact support so we can investigate.",
         "These credits reward you for being an active member of the Manus community, and we want to ensure you receive them reliably."
       ],
-      "hash": "c73cb9f5c7806a17",
+      "hash": "e0f8b56637ebd6a2",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:00.709Z"
+      "fetchedAt": "2026-12-20T00:41:45.720Z"
     },
     {
       "siteId": "genspark-super-app",
@@ -1150,8 +1150,8 @@ globalThis.PROMOS = {
         "Daily free credits."
       ],
       "hash": "d52dfffd91fe8030",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:00.710Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:45.721Z"
     },
     {
       "siteId": "genspark-super-app",
@@ -1166,8 +1166,8 @@ globalThis.PROMOS = {
         "A file made free during a promotion is marked Free and can be downloaded."
       ],
       "hash": "c933bc1cfb092feb",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:02.269Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:47.373Z"
     },
     {
       "siteId": "zed-editor",
@@ -1183,7 +1183,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5039c3ab86f8f2fe",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:02.269Z"
+      "fetchedAt": "2026-12-20T00:41:47.374Z"
     },
     {
       "siteId": "raycast-windows",
@@ -1199,7 +1199,7 @@ globalThis.PROMOS = {
       ],
       "hash": "af2dce417b051aac",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:02.270Z"
+      "fetchedAt": "2026-12-20T00:41:47.374Z"
     },
     {
       "siteId": "raycast-windows",
@@ -1214,8 +1214,8 @@ globalThis.PROMOS = {
         "Teams Free isn't a trial and doesn't expire, so you can use it for as long as you want."
       ],
       "hash": "a45553336765c559",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:02.271Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:47.375Z"
     },
     {
       "siteId": "taskade",
@@ -1230,8 +1230,8 @@ globalThis.PROMOS = {
         "Find Invite Friends in the Refer & Earn Credits card."
       ],
       "hash": "6bd4bdc3fbb100c5",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:04.003Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:48.626Z"
     },
     {
       "siteId": "taskade",
@@ -1247,7 +1247,7 @@ globalThis.PROMOS = {
       ],
       "hash": "82d430de81f4f87d",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:04.005Z"
+      "fetchedAt": "2026-12-20T00:41:48.627Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1263,7 +1263,7 @@ globalThis.PROMOS = {
       ],
       "hash": "c237c2bbf2d12e4e",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:04.006Z"
+      "fetchedAt": "2026-12-20T00:41:48.628Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1278,8 +1278,8 @@ globalThis.PROMOS = {
         "Balance check Open Billing In the app, Settings → Billing; on the web, freebuff.com/?settings=billing ."
       ],
       "hash": "f8fe69b24e669f3f",
-      "changed": true,
-      "fetchedAt": "2026-12-19T01:09:04.006Z"
+      "changed": false,
+      "fetchedAt": "2026-12-20T00:41:48.629Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1290,7 +1290,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "665f9a67a9df6540",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:04.574Z"
+      "fetchedAt": "2026-12-20T00:41:49.198Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1303,9 +1303,9 @@ globalThis.PROMOS = {
         "FREE_MODE_TIER_ONE_COUNTRIES , ...",
         "FREE_MODE_TIER_TWO_COUNTRIES , ..."
       ],
-      "hash": "bc709c5acda14089",
+      "hash": "b421e03d68854964",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:04.574Z"
+      "fetchedAt": "2026-12-20T00:41:49.198Z"
     },
     {
       "siteId": "autohand-code",
@@ -1321,7 +1321,7 @@ globalThis.PROMOS = {
       ],
       "hash": "91bbf618a8f39600",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:04.575Z"
+      "fetchedAt": "2026-12-20T00:41:49.199Z"
     },
     {
       "siteId": "autohand-code",
@@ -1337,7 +1337,7 @@ globalThis.PROMOS = {
       ],
       "hash": "143279e1edd59b2b",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:04.576Z"
+      "fetchedAt": "2026-12-20T00:41:49.200Z"
     },
     {
       "siteId": "autohand-code",
@@ -1353,7 +1353,7 @@ globalThis.PROMOS = {
       ],
       "hash": "1994454fa340ccb2",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:05.338Z"
+      "fetchedAt": "2026-12-20T00:41:49.914Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1369,7 +1369,7 @@ globalThis.PROMOS = {
       ],
       "hash": "727388f6c9976d10",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:05.339Z"
+      "fetchedAt": "2026-12-20T00:41:49.914Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1385,7 +1385,7 @@ globalThis.PROMOS = {
       ],
       "hash": "433983100cfd3073",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:05.340Z"
+      "fetchedAt": "2026-12-20T00:41:49.915Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1396,7 +1396,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "9ea5041224499d0c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:05.341Z"
+      "fetchedAt": "2026-12-20T00:41:49.916Z"
     },
     {
       "siteId": "nami-work",
@@ -1410,9 +1410,9 @@ globalThis.PROMOS = {
         "每次调用前后均可查看豆余额与消耗明细，接近额度时会提前提醒——是否继续、是否升级，决定权始终在您手里。",
         "360与北交大强强联手，共筑网安人才 360粉丝团福利！"
       ],
-      "hash": "6795f4bfc37424e2",
+      "hash": "e937388436c0f71a",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:05.873Z"
+      "fetchedAt": "2026-12-20T00:41:50.468Z"
     },
     {
       "siteId": "nami-work",
@@ -1426,9 +1426,9 @@ globalThis.PROMOS = {
         "平台免费发放「超级助理体验额度」，专门抵扣它替你干活时的算力消耗。",
         "算力包有不同的类型，超级助理体验额度就是算力包的一种，由平台免费发放，可用于超级助理 对话和头像 相关的适用算力消耗，使用符合条件的功能时，系统会自动拿适用的算力包来抵扣。"
       ],
-      "hash": "e00fadad9c30d174",
+      "hash": "d52117ced3cdf446",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:05.874Z"
+      "fetchedAt": "2026-12-20T00:41:50.469Z"
     },
     {
       "siteId": "nami-work",
@@ -1437,9 +1437,9 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "纳米Work官方下载_纳米Work免费下载_纳米Work2026最新版- 360软件宝库",
       "snippets": [],
-      "hash": "f1ae2a009f77b588",
+      "hash": "fbd15b7e19931bd8",
       "changed": true,
-      "fetchedAt": "2026-12-19T01:09:05.875Z"
+      "fetchedAt": "2026-12-20T00:41:50.470Z"
     },
     {
       "siteId": "coze-cn",
@@ -1455,7 +1455,7 @@ globalThis.PROMOS = {
       ],
       "hash": "57192180d8ff027c",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:05.875Z"
+      "fetchedAt": "2026-12-20T00:41:50.470Z"
     },
     {
       "siteId": "coze-cn",
@@ -1471,7 +1471,7 @@ globalThis.PROMOS = {
       ],
       "hash": "9e45be1dbb1893fa",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:10.129Z"
+      "fetchedAt": "2026-12-20T00:41:52.788Z"
     },
     {
       "siteId": "coze-cn",
@@ -1482,7 +1482,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "d4655dedcb4c71c5",
       "changed": false,
-      "fetchedAt": "2026-12-19T01:09:10.130Z"
+      "fetchedAt": "2026-12-20T00:41:52.789Z"
     }
   ]
 };
