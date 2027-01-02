@@ -1,8 +1,8 @@
 // 自动生成，请勿手改：node scripts/update-promos.mjs / GitHub Actions 每日更新
-// 生成时间 2027-01-01T02:36:43.296Z · run actions-53076718968
+// 生成时间 2027-01-02T02:34:54.296Z · run actions-53236485025
 globalThis.PROMOS = {
-  "generatedAt": "2027-01-01T02:36:43.296Z",
-  "run": "actions-53076718968",
+  "generatedAt": "2027-01-02T02:34:54.296Z",
+  "run": "actions-53236485025",
   "items": [
     {
       "siteId": "glm",
@@ -13,7 +13,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5e48a507d22998aa",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:37.864Z"
+      "fetchedAt": "2027-01-02T02:34:07.943Z"
     },
     {
       "siteId": "glm",
@@ -27,9 +27,9 @@ globalThis.PROMOS = {
         "订阅套餐后，在上述工具中调用 GLM 模型，按接入指南配置即可使用套餐额度。",
         "当套餐额度耗尽后，需要等待下一个 5 小时周期恢复额度，系统不会继续消耗您的其他资源包/账户余额。"
       ],
-      "hash": "d136266fc772020b",
+      "hash": "85e7bba6f4c26795",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:35:37.906Z"
+      "fetchedAt": "2027-01-02T02:34:07.996Z"
     },
     {
       "siteId": "kimi",
@@ -39,8 +39,8 @@ globalThis.PROMOS = {
       "title": "Kimi Code —— 搭载 Kimi K3.2 Flash 的 AI 编程 Agent，覆盖 CLI、VS Code 插件和桌面客户端",
       "snippets": [],
       "hash": "a41c2a9b5d71063c",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:37.907Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:07.997Z"
     },
     {
       "siteId": "kimi",
@@ -53,9 +53,9 @@ globalThis.PROMOS = {
         "邀请人记录为 key 持有者。",
         "响应中的被邀请人联系方式已脱敏，与列表端点口径一致。"
       ],
-      "hash": "8a6819539444d780",
+      "hash": "8c4c00e47f3dd530",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:35:37.908Z"
+      "fetchedAt": "2027-01-02T02:34:07.998Z"
     },
     {
       "siteId": "kimi",
@@ -70,8 +70,8 @@ globalThis.PROMOS = {
         "月度共享额度用尽也会影响 Kimi Code。"
       ],
       "hash": "1756bdf00e197740",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:40.173Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:10.091Z"
     },
     {
       "siteId": "minimax",
@@ -81,8 +81,8 @@ globalThis.PROMOS = {
       "title": "MiniMax",
       "snippets": [],
       "hash": "164ddd14e46ec63a",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:40.174Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:10.092Z"
     },
     {
       "siteId": "minimax",
@@ -95,9 +95,9 @@ globalThis.PROMOS = {
         "其他模型同时消耗 5 小时额度和周额度。",
         "用量额度 各档位用量的实际消耗会因模型、上下文长度和任务复杂度而不同。"
       ],
-      "hash": "f8041598fe05c6db",
+      "hash": "486481266321fe33",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:35:40.175Z"
+      "fetchedAt": "2027-01-02T02:34:10.093Z"
     },
     {
       "siteId": "minimax",
@@ -108,9 +108,9 @@ globalThis.PROMOS = {
       "snippets": [
         "In usage settings, you can check your current subscription plan, credit balance, quota usage, and invoice or billing entries."
       ],
-      "hash": "cad521ccf23cb511",
+      "hash": "c92d9a6c854255aa",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:35:40.175Z"
+      "fetchedAt": "2027-01-02T02:34:10.094Z"
     },
     {
       "siteId": "mimo",
@@ -121,7 +121,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:41.935Z"
+      "fetchedAt": "2027-01-02T02:34:11.939Z"
     },
     {
       "siteId": "mimo",
@@ -137,7 +137,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e0f50e62fd84d067",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:41.937Z"
+      "fetchedAt": "2027-01-02T02:34:11.940Z"
     },
     {
       "siteId": "trae",
@@ -148,7 +148,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:41.937Z",
+      "fetchedAt": "2027-01-02T02:34:11.941Z",
       "error": "HTTP 403"
     },
     {
@@ -165,7 +165,7 @@ globalThis.PROMOS = {
       ],
       "hash": "e8e37f54c245f194",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:41.938Z"
+      "fetchedAt": "2027-01-02T02:34:11.943Z"
     },
     {
       "siteId": "trae",
@@ -181,7 +181,7 @@ globalThis.PROMOS = {
       ],
       "hash": "2415508efc5cf715",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:43.628Z"
+      "fetchedAt": "2027-01-02T02:34:13.290Z"
     },
     {
       "siteId": "qoder",
@@ -197,7 +197,7 @@ globalThis.PROMOS = {
       ],
       "hash": "346fb52f4ccc8cfb",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:43.629Z"
+      "fetchedAt": "2027-01-02T02:34:13.291Z"
     },
     {
       "siteId": "qoder",
@@ -208,7 +208,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "be502db8ba5c22da",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:43.630Z"
+      "fetchedAt": "2027-01-02T02:34:13.292Z"
     },
     {
       "siteId": "qoder",
@@ -224,7 +224,7 @@ globalThis.PROMOS = {
       ],
       "hash": "85f8cb5fd7c656dc",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:43.631Z"
+      "fetchedAt": "2027-01-02T02:34:13.293Z"
     },
     {
       "siteId": "qoder",
@@ -240,7 +240,7 @@ globalThis.PROMOS = {
       ],
       "hash": "2faa8c05cb638f9d",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:46.223Z"
+      "fetchedAt": "2027-01-02T02:34:15.754Z"
     },
     {
       "siteId": "qoder",
@@ -256,7 +256,7 @@ globalThis.PROMOS = {
       ],
       "hash": "1c3b33ed44b5ca80",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:46.224Z"
+      "fetchedAt": "2027-01-02T02:34:15.755Z"
     },
     {
       "siteId": "raccoon",
@@ -272,7 +272,7 @@ globalThis.PROMOS = {
       ],
       "hash": "776b6b986afa27db",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:46.224Z"
+      "fetchedAt": "2027-01-02T02:34:15.756Z"
     },
     {
       "siteId": "raccoon",
@@ -287,7 +287,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d861cb55c5ca41c2",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:46.225Z"
+      "fetchedAt": "2027-01-02T02:34:15.757Z"
     },
     {
       "siteId": "raccoon",
@@ -298,7 +298,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "2794435ae944a50c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:48.533Z"
+      "fetchedAt": "2027-01-02T02:34:18.408Z"
     },
     {
       "siteId": "raccoon",
@@ -313,8 +313,8 @@ globalThis.PROMOS = {
         "被邀请好友须为从未注册过小浣熊的新用户，已注册用户不计入有效邀请。"
       ],
       "hash": "e2dabf46cf77745c",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:48.534Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:18.409Z"
     },
     {
       "siteId": "loomy",
@@ -325,7 +325,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "1d57f3363e8e0e84",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:48.535Z"
+      "fetchedAt": "2027-01-02T02:34:18.409Z"
     },
     {
       "siteId": "loomy",
@@ -341,7 +341,7 @@ globalThis.PROMOS = {
       ],
       "hash": "7a2c557fa06ff360",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:48.535Z"
+      "fetchedAt": "2027-01-02T02:34:18.410Z"
     },
     {
       "siteId": "loomy",
@@ -354,7 +354,7 @@ globalThis.PROMOS = {
       ],
       "hash": "106342c06dcabfd7",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:50.452Z"
+      "fetchedAt": "2027-01-02T02:34:20.131Z"
     },
     {
       "siteId": "opencode",
@@ -365,9 +365,9 @@ globalThis.PROMOS = {
       "snippets": [
         "Free models 03 Add more models Bring your own subscription, or use OpenCode Go's curated models from $10/month."
       ],
-      "hash": "86f7ac682ea60128",
+      "hash": "5b51b20b361cde7e",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:35:50.453Z"
+      "fetchedAt": "2027-01-02T02:34:20.131Z"
     },
     {
       "siteId": "opencode",
@@ -382,8 +382,8 @@ globalThis.PROMOS = {
         "Muse Ember 1.1 Free is free on OpenCode for a limited time."
       ],
       "hash": "318e4082c3de68e9",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:50.454Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:20.132Z"
     },
     {
       "siteId": "commandcode",
@@ -398,8 +398,8 @@ globalThis.PROMOS = {
         "GOAT $10 /mo with up to $100 credits ~50 models // best coding agent for open models. best coding agent for open models."
       ],
       "hash": "2dcbbb39e4fcdc56",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:50.454Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:20.133Z"
     },
     {
       "siteId": "devin",
@@ -410,7 +410,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "879e9f5abe805e6e",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.021Z"
+      "fetchedAt": "2027-01-02T02:34:20.732Z"
     },
     {
       "siteId": "devin",
@@ -424,7 +424,7 @@ globalThis.PROMOS = {
       ],
       "hash": "1ff7d019fc5b46fb",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.022Z"
+      "fetchedAt": "2027-01-02T02:34:20.733Z"
     },
     {
       "siteId": "copilot",
@@ -440,7 +440,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b1fa58cf9eb3cca5",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.022Z"
+      "fetchedAt": "2027-01-02T02:34:20.734Z"
     },
     {
       "siteId": "copilot",
@@ -456,7 +456,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5146794b9583ec66",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.023Z"
+      "fetchedAt": "2027-01-02T02:34:20.735Z"
     },
     {
       "siteId": "sensenova",
@@ -466,8 +466,8 @@ globalThis.PROMOS = {
       "title": "日日新 - 商汤科技大模型平台 | SenseNova",
       "snippets": [],
       "hash": "f027868b64cdfdf1",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:35:51.928Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:21.414Z"
     },
     {
       "siteId": "gemini",
@@ -483,7 +483,7 @@ globalThis.PROMOS = {
       ],
       "hash": "df329c8b00a269ee",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.929Z"
+      "fetchedAt": "2027-01-02T02:34:21.415Z"
     },
     {
       "siteId": "workbuddy",
@@ -494,7 +494,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "8ca59adff7a7150c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.930Z"
+      "fetchedAt": "2027-01-02T02:34:21.416Z"
     },
     {
       "siteId": "workbuddy",
@@ -510,7 +510,7 @@ globalThis.PROMOS = {
       ],
       "hash": "8df7394a43a5dacf",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:51.930Z"
+      "fetchedAt": "2027-01-02T02:34:21.417Z"
     },
     {
       "siteId": "workbuddy",
@@ -526,7 +526,7 @@ globalThis.PROMOS = {
       ],
       "hash": "f7b068e3fcb2d055",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:53.565Z"
+      "fetchedAt": "2027-01-02T02:34:22.739Z"
     },
     {
       "siteId": "workbuddy",
@@ -537,7 +537,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "e3b0c44298fc1c14",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:53.565Z"
+      "fetchedAt": "2027-01-02T02:34:22.739Z"
     },
     {
       "siteId": "opendesign",
@@ -570,7 +570,7 @@ globalThis.PROMOS = {
       ],
       "hash": "3df5023266bc6145",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:53.566Z"
+      "fetchedAt": "2027-01-02T02:34:22.740Z"
     },
     {
       "siteId": "doubao-work",
@@ -586,7 +586,7 @@ globalThis.PROMOS = {
       ],
       "hash": "aa0cb7a5e5cc4067",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:55.864Z"
+      "fetchedAt": "2027-01-02T02:34:26.322Z"
     },
     {
       "siteId": "lobsterai",
@@ -600,7 +600,7 @@ globalThis.PROMOS = {
       ],
       "hash": "11a46008def5c204",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:55.865Z"
+      "fetchedAt": "2027-01-02T02:34:26.323Z"
     },
     {
       "siteId": "lobsterai",
@@ -611,7 +611,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "5b74c9a51196be81",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:55.866Z"
+      "fetchedAt": "2027-01-02T02:34:26.324Z"
     },
     {
       "siteId": "lobsterai",
@@ -622,7 +622,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:55.866Z",
+      "fetchedAt": "2027-01-02T02:34:26.325Z",
       "error": "HTTP 406"
     },
     {
@@ -634,7 +634,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:57.824Z",
+      "fetchedAt": "2027-01-02T02:34:28.342Z",
       "error": "HTTP 405"
     },
     {
@@ -648,7 +648,7 @@ globalThis.PROMOS = {
       ],
       "hash": "54c1c1e78d2be145",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:57.825Z"
+      "fetchedAt": "2027-01-02T02:34:28.343Z"
     },
     {
       "siteId": "phanthywork",
@@ -664,7 +664,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4d93a81b8a2b700d",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:57.826Z"
+      "fetchedAt": "2027-01-02T02:34:28.344Z"
     },
     {
       "siteId": "qwenwork",
@@ -677,7 +677,7 @@ globalThis.PROMOS = {
       ],
       "hash": "075a97a21a7b7207",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:35:57.826Z"
+      "fetchedAt": "2027-01-02T02:34:28.344Z"
     },
     {
       "siteId": "qwenwork",
@@ -692,8 +692,8 @@ globalThis.PROMOS = {
         "每日赠送权益有效期内不参与月赠；"
       ],
       "hash": "d537204ada9e0a0c",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:01.486Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:30.291Z"
     },
     {
       "siteId": "qwenwork",
@@ -708,8 +708,8 @@ globalThis.PROMOS = {
         "​ 福利到账与查询 查看会员或积分：福利发放至参与活动的「千问办公」账号，在「千问办公桌面端」左下角，点击「设置 订阅和用量」。"
       ],
       "hash": "79dbcd73e53f3e02",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:01.487Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:30.292Z"
     },
     {
       "siteId": "qwenwork",
@@ -724,8 +724,8 @@ globalThis.PROMOS = {
         "每天花几分钟完成几个小任务，就能领走积分奖励。"
       ],
       "hash": "73bd24b9b21f50de",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:01.488Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:30.293Z"
     },
     {
       "siteId": "officeace",
@@ -739,8 +739,8 @@ globalThis.PROMOS = {
         "体验版的积分没用完就升级了，剩余积分还能用吗？"
       ],
       "hash": "7305587acf9ae5e9",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:01.489Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:30.294Z"
     },
     {
       "siteId": "officeace",
@@ -756,7 +756,7 @@ globalThis.PROMOS = {
       ],
       "hash": "40d44b7b1f9b23bd",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:02.641Z"
+      "fetchedAt": "2027-01-02T02:34:31.638Z"
     },
     {
       "siteId": "codearts",
@@ -771,8 +771,8 @@ globalThis.PROMOS = {
         "点击“每日领取”，即可获得相应积分。"
       ],
       "hash": "d149f7778ae19703",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:02.642Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:31.639Z"
     },
     {
       "siteId": "codearts",
@@ -787,8 +787,8 @@ globalThis.PROMOS = {
         "公测 套餐管理 2026年12月11日 序号 功能名称 功能描述 阶段 相关文档 1 性能与稳定性优化 list_shell工具增强，优化bash后台命令稳定性。"
       ],
       "hash": "b4fbb6d5a3d9f026",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:02.643Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:31.640Z"
     },
     {
       "siteId": "zcode",
@@ -804,7 +804,7 @@ globalThis.PROMOS = {
       ],
       "hash": "770a72b295bc3dce",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:02.643Z"
+      "fetchedAt": "2027-01-02T02:34:31.641Z"
     },
     {
       "siteId": "zcode",
@@ -818,8 +818,8 @@ globalThis.PROMOS = {
         "额度重置核销前增加确认页，避免误核销。"
       ],
       "hash": "107600606a066cf7",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:04.422Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:33.466Z"
     },
     {
       "siteId": "autoclaw",
@@ -830,7 +830,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "c423965e1f66fee5",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:04.423Z"
+      "fetchedAt": "2027-01-02T02:34:33.467Z"
     },
     {
       "siteId": "autoclaw",
@@ -843,7 +843,7 @@ globalThis.PROMOS = {
       ],
       "hash": "50e88d2b6a98c8ce",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:04.423Z"
+      "fetchedAt": "2027-01-02T02:34:33.468Z"
     },
     {
       "siteId": "autoclaw",
@@ -852,9 +852,9 @@ globalThis.PROMOS = {
       "kind": "text",
       "title": "智谱AutoClaw博客-智谱autoclaw(澳龙)教程资讯-AI数字员工干货",
       "snippets": [],
-      "hash": "fd23077695016152",
+      "hash": "996228836291b75b",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:36:04.424Z"
+      "fetchedAt": "2027-01-02T02:34:33.468Z"
     },
     {
       "siteId": "stepfun",
@@ -865,7 +865,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "f061a32890b1ca30",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:06.449Z"
+      "fetchedAt": "2027-01-02T02:34:36.017Z"
     },
     {
       "siteId": "joyclaw",
@@ -876,7 +876,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "3e545c5140fb1c9e",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:06.450Z"
+      "fetchedAt": "2027-01-02T02:34:36.019Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -892,7 +892,7 @@ globalThis.PROMOS = {
       ],
       "hash": "a9584addffb39371",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:06.450Z"
+      "fetchedAt": "2027-01-02T02:34:36.019Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -903,7 +903,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "28bb20f80dad441c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:06.451Z"
+      "fetchedAt": "2027-01-02T02:34:36.020Z"
     },
     {
       "siteId": "wps-lingxi",
@@ -918,7 +918,7 @@ globalThis.PROMOS = {
       ],
       "hash": "77be2227a370074e",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:08.755Z"
+      "fetchedAt": "2027-01-02T02:34:38.442Z"
     },
     {
       "siteId": "astudio",
@@ -934,7 +934,7 @@ globalThis.PROMOS = {
       ],
       "hash": "49c4ff22716c7002",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:08.756Z"
+      "fetchedAt": "2027-01-02T02:34:38.442Z"
     },
     {
       "siteId": "astudio",
@@ -950,7 +950,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d6168d0d2cfeee8f",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:08.757Z"
+      "fetchedAt": "2027-01-02T02:34:38.443Z"
     },
     {
       "siteId": "deepai-code",
@@ -966,7 +966,7 @@ globalThis.PROMOS = {
       ],
       "hash": "6fe935f9802900c0",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:08.757Z"
+      "fetchedAt": "2027-01-02T02:34:38.444Z"
     },
     {
       "siteId": "deepai-code",
@@ -982,7 +982,7 @@ globalThis.PROMOS = {
       ],
       "hash": "efef91b127531c3a",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:10.190Z"
+      "fetchedAt": "2027-01-02T02:34:40.103Z"
     },
     {
       "siteId": "today-ai",
@@ -995,7 +995,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5f094b9422717c5c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:10.191Z"
+      "fetchedAt": "2027-01-02T02:34:40.104Z"
     },
     {
       "siteId": "today-ai",
@@ -1008,7 +1008,7 @@ globalThis.PROMOS = {
       ],
       "hash": "1c1f658cefc7c84b",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:10.191Z"
+      "fetchedAt": "2027-01-02T02:34:40.105Z"
     },
     {
       "siteId": "today-ai",
@@ -1022,7 +1022,7 @@ globalThis.PROMOS = {
       ],
       "hash": "60a7b1ffbc4b776e",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:10.192Z"
+      "fetchedAt": "2027-01-02T02:34:40.106Z"
     },
     {
       "siteId": "perch-ai",
@@ -1038,7 +1038,7 @@ globalThis.PROMOS = {
       ],
       "hash": "a090200f7f594004",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:13.457Z"
+      "fetchedAt": "2027-01-02T02:34:43.115Z"
     },
     {
       "siteId": "perch-ai",
@@ -1051,7 +1051,7 @@ globalThis.PROMOS = {
       ],
       "hash": "0cae53c082513b41",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:13.458Z"
+      "fetchedAt": "2027-01-02T02:34:43.116Z"
     },
     {
       "siteId": "teleagent",
@@ -1067,7 +1067,7 @@ globalThis.PROMOS = {
       ],
       "hash": "5be0963af0bdd9c3",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:13.458Z"
+      "fetchedAt": "2027-01-02T02:34:43.116Z"
     },
     {
       "siteId": "teleagent",
@@ -1083,7 +1083,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ef5f871112eec6b4",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:13.459Z"
+      "fetchedAt": "2027-01-02T02:34:43.117Z"
     },
     {
       "siteId": "kiro",
@@ -1099,7 +1099,7 @@ globalThis.PROMOS = {
       ],
       "hash": "3070a3ecf9f9e018",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:16.260Z"
+      "fetchedAt": "2027-01-02T02:34:46.007Z"
     },
     {
       "siteId": "manus-desktop",
@@ -1115,7 +1115,7 @@ globalThis.PROMOS = {
       ],
       "hash": "3637bed218d7a295",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:16.261Z"
+      "fetchedAt": "2027-01-02T02:34:46.009Z"
     },
     {
       "siteId": "manus-desktop",
@@ -1131,7 +1131,7 @@ globalThis.PROMOS = {
       ],
       "hash": "60457e8b940ba56b",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:16.261Z"
+      "fetchedAt": "2027-01-02T02:34:46.009Z"
     },
     {
       "siteId": "genspark-super-app",
@@ -1145,9 +1145,9 @@ globalThis.PROMOS = {
         "When credits replenish Plan Refresh schedule Free 100 credits/day.",
         "Daily free credits."
       ],
-      "hash": "51384627adcd445c",
+      "hash": "da3e9ad1114d5c25",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:36:16.262Z"
+      "fetchedAt": "2027-01-02T02:34:46.010Z"
     },
     {
       "siteId": "genspark-super-app",
@@ -1161,9 +1161,9 @@ globalThis.PROMOS = {
         "Free Plan Every Genspark account starts on the Free plan.",
         "A file made free during a promotion is marked Free and can be downloaded."
       ],
-      "hash": "758c76ea6bdc76fc",
-      "changed": false,
-      "fetchedAt": "2027-01-01T02:36:17.468Z"
+      "hash": "67aef0f87539a94b",
+      "changed": true,
+      "fetchedAt": "2027-01-02T02:34:47.606Z"
     },
     {
       "siteId": "zed-editor",
@@ -1177,9 +1177,9 @@ globalThis.PROMOS = {
         "GPT-6 Luna is the only hosted model available during the free trial.",
         "Free forever."
       ],
-      "hash": "5039c3ab86f8f2fe",
-      "changed": false,
-      "fetchedAt": "2027-01-01T02:36:17.469Z"
+      "hash": "6ae38ed5144d61ce",
+      "changed": true,
+      "fetchedAt": "2027-01-02T02:34:47.606Z"
     },
     {
       "siteId": "raycast-windows",
@@ -1195,7 +1195,7 @@ globalThis.PROMOS = {
       ],
       "hash": "af2dce417b051aac",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:17.470Z"
+      "fetchedAt": "2027-01-02T02:34:47.607Z"
     },
     {
       "siteId": "raycast-windows",
@@ -1211,7 +1211,7 @@ globalThis.PROMOS = {
       ],
       "hash": "80119d47cbf18133",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:17.470Z"
+      "fetchedAt": "2027-01-02T02:34:47.608Z"
     },
     {
       "siteId": "taskade",
@@ -1227,7 +1227,7 @@ globalThis.PROMOS = {
       ],
       "hash": "b9712363605abd41",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:18.362Z"
+      "fetchedAt": "2027-01-02T02:34:49.215Z"
     },
     {
       "siteId": "taskade",
@@ -1243,7 +1243,7 @@ globalThis.PROMOS = {
       ],
       "hash": "d6a734c4c2a4b19e",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:18.363Z"
+      "fetchedAt": "2027-01-02T02:34:49.216Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1258,8 +1258,8 @@ globalThis.PROMOS = {
         "Most developers use Freebuff completely free."
       ],
       "hash": "675a25e5e8bc2c72",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:18.364Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:49.217Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1286,8 +1286,8 @@ globalThis.PROMOS = {
       "title": "Freebuff: One free AI for everything",
       "snippets": [],
       "hash": "19bbbc31bbd2eaf7",
-      "changed": true,
-      "fetchedAt": "2027-01-01T02:36:18.901Z"
+      "changed": false,
+      "fetchedAt": "2027-01-02T02:34:49.773Z"
     },
     {
       "siteId": "freebuff-desktop",
@@ -1300,9 +1300,9 @@ globalThis.PROMOS = {
         "FREE_MODE_TIER_ONE_COUNTRIES , ...",
         "FREE_MODE_TIER_TWO_COUNTRIES , ..."
       ],
-      "hash": "12b41659d396734b",
+      "hash": "a6c568542150bea6",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:36:18.902Z"
+      "fetchedAt": "2027-01-02T02:34:49.774Z"
     },
     {
       "siteId": "autohand-code",
@@ -1318,7 +1318,7 @@ globalThis.PROMOS = {
       ],
       "hash": "4cdeb339e1ee9746",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:18.903Z"
+      "fetchedAt": "2027-01-02T02:34:49.775Z"
     },
     {
       "siteId": "autohand-code",
@@ -1334,7 +1334,7 @@ globalThis.PROMOS = {
       ],
       "hash": "210647b88cafba0a",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:18.903Z"
+      "fetchedAt": "2027-01-02T02:34:49.775Z"
     },
     {
       "siteId": "autohand-code",
@@ -1350,7 +1350,7 @@ globalThis.PROMOS = {
       ],
       "hash": "ad785bd3da375507",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:19.538Z"
+      "fetchedAt": "2027-01-02T02:34:50.521Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1364,9 +1364,9 @@ globalThis.PROMOS = {
         "All plans — including Free — support BYOK.",
         "30,000 monthly credits Per-seat credits that refresh each month."
       ],
-      "hash": "727388f6c9976d10",
-      "changed": false,
-      "fetchedAt": "2027-01-01T02:36:19.538Z"
+      "hash": "42765bb0a0a2810a",
+      "changed": true,
+      "fetchedAt": "2027-01-02T02:34:50.521Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1382,7 +1382,7 @@ globalThis.PROMOS = {
       ],
       "hash": "433983100cfd3073",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:19.539Z"
+      "fetchedAt": "2027-01-02T02:34:50.522Z"
     },
     {
       "siteId": "zenflow-desktop",
@@ -1393,7 +1393,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "9ea5041224499d0c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:19.540Z"
+      "fetchedAt": "2027-01-02T02:34:50.523Z"
     },
     {
       "siteId": "nami-work",
@@ -1407,9 +1407,9 @@ globalThis.PROMOS = {
         "每次调用前后均可查看豆余额与消耗明细，接近额度时会提前提醒——是否继续、是否升级，决定权始终在您手里。",
         "360与北交大强强联手，共筑网安人才 360粉丝团福利！"
       ],
-      "hash": "ef0ec8fabbdae0f3",
+      "hash": "32a5d3f880284a99",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:36:20.211Z"
+      "fetchedAt": "2027-01-02T02:34:51.025Z"
     },
     {
       "siteId": "nami-work",
@@ -1423,21 +1423,20 @@ globalThis.PROMOS = {
         "平台免费发放「超级助理体验额度」，专门抵扣它替你干活时的算力消耗。",
         "算力包有不同的类型，超级助理体验额度就是算力包的一种，由平台免费发放，可用于超级助理 对话和头像 相关的适用算力消耗，使用符合条件的功能时，系统会自动拿适用的算力包来抵扣。"
       ],
-      "hash": "653bab2e1b23e460",
+      "hash": "9e8d239bd77a9850",
       "changed": true,
-      "fetchedAt": "2027-01-01T02:36:20.212Z"
+      "fetchedAt": "2027-01-02T02:34:51.026Z"
     },
     {
       "siteId": "nami-work",
       "url": "https://baoku.360.cn/qbfl/600024178.html",
-      "status": "error",
+      "status": "ok",
       "kind": "text",
-      "title": "",
+      "title": "纳米Work官方下载_纳米Work免费下载_纳米Work2026最新版- 360软件宝库",
       "snippets": [],
-      "hash": "",
+      "hash": "9fc4c532872e713a",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:20.213Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT"
+      "fetchedAt": "2027-01-02T02:34:51.027Z"
     },
     {
       "siteId": "coze-cn",
@@ -1453,7 +1452,7 @@ globalThis.PROMOS = {
       ],
       "hash": "57192180d8ff027c",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:20.213Z"
+      "fetchedAt": "2027-01-02T02:34:51.028Z"
     },
     {
       "siteId": "coze-cn",
@@ -1469,7 +1468,7 @@ globalThis.PROMOS = {
       ],
       "hash": "9e45be1dbb1893fa",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:42.563Z"
+      "fetchedAt": "2027-01-02T02:34:53.410Z"
     },
     {
       "siteId": "coze-cn",
@@ -1480,7 +1479,7 @@ globalThis.PROMOS = {
       "snippets": [],
       "hash": "d4655dedcb4c71c5",
       "changed": false,
-      "fetchedAt": "2027-01-01T02:36:42.564Z"
+      "fetchedAt": "2027-01-02T02:34:53.410Z"
     }
   ]
 };
